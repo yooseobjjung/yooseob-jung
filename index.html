@@ -1,502 +1,98 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>YooSeob Jung — Data & Product Analytics</title>
-<meta name="description" content="YooSeob Jung — analyst who defines the metric, ships the pipeline, and holds it accountable. Data & product analytics across AI evaluation, engineering, and growth." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F1F0EC'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' text-anchor='middle' fill='%237E1E3A'%3EY%3C/text%3E%3C/svg%3E" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css" />
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081722"><meta name="description" content="YooSeob Jung — AI solutions, API integrations, and growth measurement. Selected architecture-focused case studies and technical experience.">
+<title>YooSeob Jung — Solutions, Systems & Growth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
 <style>
-  :root{
-    --paper:#F1F0EC;
-    --panel:#FBFAF7;
-    --panel-2:#F6F5F1;
-    --ink:#17191C;
-    --slate:#55585D;
-    --faint:#8A8D91;
-    --line:#D9D8D1;
-    --line-strong:#C7C6BD;
-    --oxblood:#7E1E3A;
-    --oxblood-2:#9A2B4A;
-    --graphite:#3B4A52;
-    --graph:#4E6B78;
-    --ok:#356B4E;
-    --r:4px;
-    --maxw:1120px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{
-    margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Inter",system-ui,sans-serif;
-    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
-    font-variant-numeric:tabular-nums;
-  }
-  h1,h2,h3,h4{font-family:"Archivo",sans-serif;font-weight:700;letter-spacing:-0.02em;line-height:1.05;margin:0}
-  a{color:inherit;text-decoration:none}
-  .mono{font-family:"IBM Plex Mono",monospace}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
-  .eyebrow{
-    font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:0.18em;
-    text-transform:uppercase;color:var(--faint);font-weight:500;
-  }
-  .accent{color:var(--oxblood)}
+:root{--oxblood:#6277D9;--graphite:#254B60;--graph:#2BA69B;--faint:#7C969D;--slate:#58717B;--line-strong:#BCCDCF;--ok:#138A76;--ink:#142B34;--night:#081722;--night2:#112936;--paper:#F2F6F5;--panel:#ffffff;--ink:#142B34;--muted:#5B7077;--soft:#DCE5E5;--line:#D7E2E2;--violet:#7975E7;--cyan:#62E1D0;--blue:#4D73DC;--r:18px;--mono:'IBM Plex Mono',monospace;--sans:'DM Sans',sans-serif;--display:'Manrope',sans-serif}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--violet);outline-offset:4px}::selection{background:#8fe8dc;color:#071c26}.shell{width:min(1250px,calc(100% - 72px));margin-inline:auto}.micro{font:500 10.5px/1.55 var(--mono);letter-spacing:.14em;text-transform:uppercase}h1,h2,h3,h4,p{margin-top:0}h1,h2,h3{font-family:var(--display);letter-spacing:-.055em}h2{font-size:clamp(34px,4.8vw,65px);line-height:1.15}p{max-width:75ch}.light-text{color:#a5bfca}.divider{height:1px;background:var(--line)}
+.progress{position:fixed;left:0;top:0;height:3px;width:0;background:var(--cyan);z-index:101;pointer-events:none}nav.site-nav{position:sticky;top:0;z-index:100;background:rgba(8,23,34,.94);border-bottom:1px solid rgba(255,255,255,.11);backdrop-filter:blur(20px)}.nav-in{height:72px;display:flex;align-items:center;justify-content:space-between;gap:25px}.wordmark{font:800 18px var(--display);letter-spacing:-.055em;color:#f7faf9;white-space:nowrap}.wordmark em{font-style:normal;color:var(--cyan)}.nav-actions{display:flex;align-items:center;gap:30px}.nav-actions a{font:500 11px var(--mono);color:#bed0d4;transition:color .2s}.nav-actions a:hover{color:#fff}.nav-actions .nav-contact{padding:11px 18px;border:1px solid rgba(98,225,208,.58);border-radius:99px;color:var(--cyan)}.hamburger{display:none;color:#fff;border:1px solid #4d6774;background:transparent;padding:8px 12px;border-radius:9px;font:12px var(--mono)}
+.hero{background:var(--night);color:#f1faf8;position:relative;overflow:hidden}.hero:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 75% 38%,rgba(49,111,133,.3),transparent 44%),linear-gradient(90deg,transparent 97%,rgba(128,184,196,.04) 98%);pointer-events:none}.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(173,218,217,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(173,218,217,.045) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(to right,transparent 5%,#000 80%);pointer-events:none}.hero-content{position:relative;display:grid;grid-template-columns:1fr 0.86fr;align-items:center;min-height:650px;gap:45px;padding:95px 0 80px}.eyebrow{font:500 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:27px}.hero h1{font-size:clamp(53px,6.65vw,100px);line-height:1.04;margin-bottom:28px;font-weight:700}.hero h1 span{display:block;color:var(--cyan)}.hero-lede{font:400 clamp(17px,1.9vw,22px)/1.55 var(--sans);color:#c9dade;max-width:620px;margin-bottom:34px}.hero-lede strong{color:#fff;font-weight:600}.cta-row{display:flex;gap:12px;flex-wrap:wrap}.cta{display:inline-flex;align-items:center;gap:20px;padding:13px 19px;border-radius:999px;font:600 12px var(--mono);transition:transform .2s,background .2s}.cta:hover{transform:translateY(-3px)}.cta.fill{background:var(--cyan);color:#092531}.cta.line{border:1px solid #67858e;color:#fff}.hero-meta{border-top:1px solid rgba(255,255,255,.13);display:flex;flex-wrap:wrap;gap:40px;margin-top:53px;padding-top:26px}.hero-meta div{display:flex;flex-direction:column;gap:7px}.hero-meta strong{font:600 16px var(--display)}.hero-meta span{font:10.5px var(--mono);color:#93adb8;letter-spacing:.08em}.system-art{width:100%;height:auto;max-width:560px;filter:drop-shadow(0 22px 35px rgba(0,0,0,.2))}.system-art .pulse-ring{transform-origin:290px 264px;animation:orbit 34s linear infinite}.system-art .ring-2{animation-direction:reverse;animation-duration:26s}.system-art .glow{animation:breathe 3.5s ease-in-out infinite alternate}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes breathe{to{opacity:.5}}.hero-side-note{position:absolute;right:2px;bottom:58px;color:#91b1bb;font:10px var(--mono);letter-spacing:.12em}
+.ticker{background:#102734;color:#c9d7db;border-top:1px solid #1c3945;border-bottom:1px solid #1c3945;overflow:hidden}.ticker-track{display:flex;gap:55px;white-space:nowrap;padding:16px 0;font:11px var(--mono);letter-spacing:.11em}.ticker-track span:before{content:'◈';color:var(--cyan);margin-right:19px}
+.section{padding:104px 0}.section-heading{display:grid;grid-template-columns:190px 1fr;gap:28px;align-items:start;margin-bottom:45px}.index{font:11px var(--mono);color:#527381;text-transform:uppercase;letter-spacing:.12em;padding-top:14px}.section-heading h2{margin-bottom:15px;max-width:900px}.section-heading p{font-size:16px;color:var(--muted);margin-bottom:0}.filterbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:28px}.filterbar button{background:transparent;border:1px solid var(--line);color:#45606b;padding:9px 14px;border-radius:999px;font:500 11px var(--mono)}.filterbar button[aria-pressed=true],.filterbar button:hover{background:var(--night);color:#fff;border-color:var(--night)}.filter-count{margin-left:auto;color:#728992;font:11px var(--mono)}.disclosure{padding:17px 21px;background:#e8eeee;border-left:3px solid var(--blue);border-radius:4px 12px 12px 4px;color:#48636d;font-size:13px;margin-bottom:34px}.disclosure strong{color:#183742}.case{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,42px);margin-bottom:28px;box-shadow:0 20px 55px rgba(16,49,62,.035);transition:border-color .3s,box-shadow .3s;scroll-margin-top:95px}.case:hover{border-color:#9cb9c4;box-shadow:0 24px 65px rgba(10,48,60,.09)}.case[hidden]{display:none!important}.case-topline{display:flex;align-items:center;justify-content:space-between;padding-bottom:19px;border-bottom:1px solid var(--line);color:#60808c}.case-num{font:11px var(--mono);color:#8da3a9}.case-header{display:flex;align-items:start;justify-content:space-between;gap:28px;padding-top:28px}.case-eyebrow{font:500 12px var(--mono);color:#477b82;margin:0 0 10px}.case h3{font-size:clamp(35px,4.5vw,58px);line-height:1.12;margin-bottom:12px}.case-headline{font:600 clamp(16px,1.5vw,21px)/1.42 var(--display);color:#36515d;max-width:620px;margin-bottom:12px}.case-tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:310px}.case-tags span{padding:5px 10px;border-radius:5px;background:#edf3f3;color:#3c6470;font:10px var(--mono);white-space:nowrap}.case-description{color:#5e747b;font-size:15px;line-height:1.75;margin:12px 0 29px;max-width:960px}.case-layout{display:grid;grid-template-columns:.87fr 1.13fr;gap:38px;border-top:1px solid var(--line);padding-top:26px}.section-label{font:600 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#3b8182;margin:25px 0 10px}.case-narrative .section-label:first-child{margin-top:6px}.case-narrative p,.solution-steps{font-size:14px;color:#536c73;line-height:1.75}.solution-steps{padding-left:20px;margin-top:8px}.solution-steps li{padding:0 0 12px 8px}.solution-steps li::marker{color:#367e88;font-family:var(--mono)}.role-relevance{color:#244d5d!important;font-weight:600}.demo-facts{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}.demo-facts span{border:1px solid #cfe0df;border-radius:99px;color:#456d75;padding:6px 11px;font:10px var(--mono)}.case-visual{background:#f3f7f7;border:1px solid #dfe8e9;border-radius:15px;padding:21px;min-width:0}.visual-top{display:flex;justify-content:space-between;gap:10px;color:#42636c;margin-bottom:16px}.signal-dot{width:8px;height:8px;border-radius:50%;background:#3bb7a8;box-shadow:0 0 0 5px #d9f1eb}.visual-note{font:11px/1.7 var(--mono);color:#769096;margin:14px 0 0}.p-grid{display:block}.p-grid>.field{display:none}.field .lab{display:none}.panelviz{background:#fff;border:1px solid #dce8e8;border-radius:10px;padding:13px;margin-bottom:12px}.panelviz .ptitle{display:flex;justify-content:space-between;gap:10px;font:10px var(--mono);color:#516e78;text-transform:uppercase;letter-spacing:.06em}.panelviz svg{max-width:100%;width:100%;height:auto}.panelviz svg text{font-family:var(--mono)}.legend{display:flex;flex-wrap:wrap;gap:11px;font:10px var(--mono);color:#637d83;margin-top:9px}.legend span{display:flex;align-items:center;gap:5px}.legend i{width:11px;height:3px;display:inline-block}.metricrow{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:12px;border:1px solid #dbe5e7;background:#dbe5e7;border-radius:10px;overflow:hidden}.metricrow .m{padding:12px 8px;background:#fff;min-width:0}.metricrow .mk{font:9px var(--mono);color:#6c8a91;line-height:1.4}.metricrow .mv{font:700 clamp(17px,2vw,25px) var(--display);color:#173945;margin-top:9px;white-space:nowrap}.metricrow small{font-size:10px}.delta-up{color:#168878}.code-wrap{margin-top:26px}.code-wrap details.code{border:1px solid #dce6e6;border-radius:10px;overflow:hidden}.code-wrap summary{list-style:none;padding:14px 16px;font:11px var(--mono);color:#3f626c;cursor:pointer;background:#f1f6f5}.code-wrap summary::-webkit-details-marker{display:none}.code-wrap .plus{float:right}.code-wrap pre{margin:0;padding:0;max-height:420px;overflow:auto;background:#081923}.code-wrap code{display:block;padding:19px;font:11px/1.75 var(--mono);white-space:pre;color:#d7edec}.code-wrap .code-cap{font:10px/1.7 var(--mono);padding:10px 16px;color:#5d7b83;background:#f1f6f5}.case-visual .field{display:none}
+.experience{background:#081a25;color:#edf7f6}.experience .index{color:#84aebc}.experience .section-heading p{color:#a9c2c8}.timeline{border-top:1px solid #24414a}.job{display:grid;grid-template-columns:220px 1fr;gap:45px;padding:35px 0;border-bottom:1px solid #24414a}.job-time{font:11px/1.8 var(--mono);color:#97b4bc}.job h3{font:700 25px var(--display);letter-spacing:-.035em;margin:0 0 5px}.job .job-title{color:var(--cyan);font:11px var(--mono);margin-bottom:16px}.job p{color:#b4c8cd;font-size:14px;line-height:1.85;margin:0 0 10px;max-width:830px}.job p strong{color:#edf7f6}.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.expertise-card{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.expertise-card h3{font:700 18px var(--display);letter-spacing:-.03em}.expertise-card .micro{color:#408383}.expertise-card p{font-size:13px;color:#667e86;margin:14px 0 0}.skills{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}.skills span{border:1px solid #d7e2e2;background:#f4f8f8;border-radius:6px;padding:8px 12px;font:11px var(--mono);color:#456771}.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:55px}.about-copy{font:400 20px/1.8 var(--sans);color:#4d6972}.fact-list{border-top:1px solid var(--line)}.fact-list div{padding:18px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:15px}.fact-list span{font:11px var(--mono);color:#68828a}.fact-list b{font:600 13px var(--sans);text-align:right}.contact-section{background:var(--night);color:#f7faf8;padding:100px 0}.contact-section .index{color:var(--cyan)}.contact-section h2{max-width:1000px}.contact-section h2 span{color:var(--cyan)}.contact-section p{color:#acc5cb}.contact-options{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.contact-options a{border:1px solid #577783;border-radius:999px;padding:13px 18px;font:12px var(--mono)}.contact-options a:hover{background:var(--cyan);color:#071923;border-color:var(--cyan)}footer{background:#06151e;color:#7696a2;border-top:1px solid #1c3743;padding:28px 0;font:10px/1.7 var(--mono)}footer .shell{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}.no-js .reveal{opacity:1;transform:none}
+@media(max-width:1000px){.hero-content{grid-template-columns:1fr}.hero-visual{max-width:520px;margin:-25px auto 0}.hero-side-note{display:none}.case-layout{grid-template-columns:1fr}.case-header{flex-direction:column}.case-tags{justify-content:flex-start;max-width:none}.expertise-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.shell{width:min(100% - 36px,1250px)}.nav-in{height:64px}.hamburger{display:block}.nav-actions{display:none;position:absolute;top:64px;left:0;right:0;padding:20px;background:#0d2531;flex-direction:column;align-items:flex-start;gap:18px;border-bottom:1px solid #41616d}.nav-actions.open{display:flex}.hero-content{min-height:0;padding:69px 0 45px}.hero h1{font-size:clamp(46px,13vw,74px)}.hero-meta{gap:24px}.hero-visual{width:100%}.section{padding:70px 0}.section-heading{grid-template-columns:1fr;gap:3px}.section-heading h2{font-size:36px}.case{padding:21px;border-radius:15px}.case h3{font-size:40px}.case-visual{padding:12px}.job{grid-template-columns:1fr;gap:8px;padding:26px 0}.expertise-grid,.about-grid{grid-template-columns:1fr}.filter-count{width:100%;margin-top:5px}.ticker-track{gap:27px}.contact-section{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.system-art .pulse-ring,.system-art .glow{animation:none}.cta{transition:none}}
+</style></head><body class="no-js"><div class="progress" id="readingProgress" aria-hidden="true"></div>
+<nav class="site-nav"><div class="shell nav-in"><a class="wordmark" href="#top" aria-label="YooSeob Jung homepage">YSJ<em> / </em>STUDIO</a><button class="hamburger" id="mobileMenu" aria-controls="navLinks" aria-expanded="false">MENU +</button><div class="nav-actions" id="navLinks"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#capabilities">Capabilities</a><a href="#about">About</a><a href="#contact" class="nav-contact">Let's connect ↗</a></div></div></nav>
+<main><section class="hero" id="top"><div class="hero-grid"></div><div class="shell hero-content"><div><p class="eyebrow">YOOSEOB JUNG / SOLUTIONS & SYSTEMS</p><h1>Architecting<br><span>what's next.</span></h1><p class="hero-lede">I connect <strong>business ambition</strong> to <strong>technical execution</strong> — designing AI workflows, API integrations, and measurement systems that turn ambiguous problems into measurable outcomes.</p><div class="cta-row"><a class="cta fill" href="#work">Explore case studies <span aria-hidden="true">↗</span></a><a class="cta line" href="#experience">My background ↗</a></div><div class="hero-meta"><div><strong>6 APAC markets</strong><span>AI EVALUATION SCOPE</span></div><div><strong>~$1M</strong><span>PROJECTED ANNUAL APAC IMPACT</span></div><div><strong>Korean · English</strong><span>NATIVE FLUENCY</span></div></div></div>
+<div class="hero-visual" aria-hidden="true"><svg class="system-art" viewBox="0 0 580 570" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="orb" x1="0" y1="0" x2="530" y2="560"><stop stop-color="#6de6d7"/><stop offset=".53" stop-color="#829cf0"/><stop offset="1" stop-color="#67b8d0"/></linearGradient><radialGradient id="cloud"><stop stop-color="#5c92a2" stop-opacity=".22"/><stop offset="1" stop-color="#5c92a2" stop-opacity="0"/></radialGradient></defs><circle cx="290" cy="264" r="245" fill="url(#cloud)"/><g stroke="#527987" stroke-width="1" opacity=".55"><circle cx="290" cy="264" r="205"/><circle cx="290" cy="264" r="150"/><circle cx="290" cy="264" r="95"/></g><g class="pulse-ring"><ellipse cx="290" cy="264" rx="215" ry="82" transform="rotate(-34 290 264)" stroke="url(#orb)" stroke-width="1.5" opacity=".7"/><circle class="glow" cx="114" cy="387" r="8" fill="#6de6d7"/></g><g class="pulse-ring ring-2"><ellipse cx="290" cy="264" rx="213" ry="89" transform="rotate(44 290 264)" stroke="#8996ed" stroke-width="1.3" opacity=".75"/><circle class="glow" cx="120" cy="136" r="6" fill="#8996ed"/></g><g stroke="url(#orb)" stroke-width="1.4"><path d="M290 264L115 151M290 264L455 164M290 264L447 386M290 264L166 431" opacity=".7"/></g><g><circle cx="290" cy="264" r="55" fill="#0b2733" stroke="#83ddd7" stroke-width="1.5"/><circle cx="290" cy="264" r="35" fill="#143947"/><path d="M270 267L285 282L312 247" stroke="#83ddd7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="#122e3e" stroke="#70c9d5"><rect x="53" y="104" rx="12" width="125" height="70"/><rect x="401" y="110" rx="12" width="128" height="70"/><rect x="392" y="350" rx="12" width="140" height="76"/><rect x="110" y="394" rx="12" width="132" height="76"/></g><g font-family="monospace" font-size="12" fill="#d8f6f0" text-anchor="middle"><text x="115" y="131">DISCOVER</text><text x="115" y="151" fill="#7ac9c7" font-size="10">CLIENT NEEDS</text><text x="465" y="137">DESIGN</text><text x="465" y="157" fill="#7ac9c7" font-size="10">SYSTEMS + APIS</text><text x="462" y="377">DELIVER</text><text x="462" y="398" fill="#7ac9c7" font-size="10">QUALITY + SCALE</text><text x="176" y="421">MEASURE</text><text x="176" y="442" fill="#7ac9c7" font-size="10">GROWTH IMPACT</text></g><text x="290" y="543" text-anchor="middle" font-size="10" font-family="monospace" letter-spacing="3" fill="#84aebb">BUSINESS × ENGINEERING</text></svg></div><span class="hero-side-note">SYSTEMS / 001 — CONCEPTUAL MAP</span></div></section>
+<div class="ticker"><div class="shell ticker-track"><span>DISCOVERY → ARCHITECTURE</span><span>APIS → INTEGRATION</span><span>AI → QUALITY</span><span>DATA → GROWTH</span><span>TECHNICAL ENABLEMENT</span></div></div>
+<section class="section" id="work"><div class="shell"><div class="section-heading reveal"><div class="index">01 / Selected work</div><div><h2>Systems with a reason to exist.</h2><p>Four representative technical case studies, viewed through the lens of client problems, integration choices, reliable implementation, and business outcomes.</p></div></div><div class="filterbar" role="group" aria-label="Filter projects"><button type="button" data-category="all" aria-pressed="true">All projects</button><button type="button" data-category="ai" aria-pressed="false">AI & evaluation</button><button type="button" data-category="growth" aria-pressed="false">Growth & marketing</button><button type="button" data-category="architecture" aria-pressed="false">Architecture & data</button><span class="filter-count" id="filterCount" aria-live="polite">4 / 4 projects</span></div><div class="disclosure"><strong>About these case studies.</strong> These are representative public/synthetic-data demonstrations. Technical excerpts and visualized metrics illustrate design approaches rather than disclosing proprietary systems or proving production deployments. No live Meta API access or Meta customer deployment is claimed.</div>
 
-  /* ---------- measurement rule divider ---------- */
-  .rule{position:relative;height:1px;background:var(--line);margin:0}
-  .rule::before{
-    content:"";position:absolute;inset:0;top:-3px;height:7px;
-    background-image:repeating-linear-gradient(90deg,var(--line-strong) 0 1px,transparent 1px 56px);
-    opacity:.9;
-  }
-
-  /* ---------- nav ---------- */
-  header.nav{
-    position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);
-    backdrop-filter:saturate(1.1) blur(8px);border-bottom:1px solid var(--line);
-  }
-  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .brand{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14px;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
-  .brand .dot{width:8px;height:8px;background:var(--oxblood);border-radius:1px;display:inline-block}
-  .nav-links{display:flex;gap:26px;align-items:center}
-  .nav-links a{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--slate);letter-spacing:.03em;position:relative;padding:4px 0}
-  .nav-links a:hover{color:var(--ink)}
-  .nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1.5px;background:var(--oxblood);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
-  .nav-links a:hover::after{transform:scaleX(1)}
-  .nav-cta{font-family:"IBM Plex Mono",monospace;font-size:12.5px;border:1px solid var(--line-strong);padding:7px 13px;border-radius:var(--r);color:var(--ink)}
-  .nav-cta:hover{border-color:var(--oxblood);color:var(--oxblood)}
-  .menu-btn{display:none;background:none;border:1px solid var(--line-strong);border-radius:var(--r);padding:8px 10px;font-family:"IBM Plex Mono",monospace;font-size:12px;cursor:pointer}
-  @media(max-width:860px){
-    .nav-links{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 28px 16px}
-    .nav-links.open{display:flex}
-    .nav-links a{padding:11px 0;border-top:1px solid var(--line)}
-    .nav-links .nav-cta{margin-top:10px;text-align:center}
-    .menu-btn{display:block}
-  }
-
-  /* ---------- hero ---------- */
-  .hero{position:relative;overflow:hidden;padding:78px 0 56px}
-  .hero .grid-bg{
-    position:absolute;inset:0;pointer-events:none;
-    background-image:
-      linear-gradient(var(--line) 1px,transparent 1px),
-      linear-gradient(90deg,var(--line) 1px,transparent 1px);
-    background-size:28px 28px;opacity:.42;
-    -webkit-mask-image:radial-gradient(120% 90% at 78% 12%,#000 0%,transparent 68%);
-            mask-image:radial-gradient(120% 90% at 78% 12%,#000 0%,transparent 68%);
-  }
-  .hero-inner{position:relative}
-  .hero .loc{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:22px}
-  .chip{
-    font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.04em;color:var(--slate);
-    border:1px solid var(--line-strong);border-radius:100px;padding:5px 11px;display:inline-flex;gap:7px;align-items:center;background:var(--panel)
-  }
-  .chip .live{width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(53,107,78,.5);animation:pulse 2.4s infinite}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(53,107,78,.45)}70%{box-shadow:0 0 0 7px rgba(53,107,78,0)}100%{box-shadow:0 0 0 0 rgba(53,107,78,0)}}
-  @media(prefers-reduced-motion:reduce){.chip .live{animation:none}}
-  h1.name{font-size:clamp(46px,8.5vw,92px);font-weight:800;letter-spacing:-0.035em;margin:0 0 4px}
-  .thesis{font-size:clamp(19px,2.4vw,25px);max-width:760px;color:var(--ink);font-weight:400;line-height:1.4;margin:18px 0 0}
-  .thesis b{font-weight:600}
-  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-  .btn{
-    font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.02em;padding:11px 18px;border-radius:var(--r);
-    border:1px solid var(--ink);display:inline-flex;align-items:center;gap:9px;transition:.18s ease;cursor:pointer
-  }
-  .btn.primary{background:var(--oxblood);border-color:var(--oxblood);color:#fff}
-  .btn.primary:hover{background:var(--oxblood-2);border-color:var(--oxblood-2)}
-  .btn.ghost{background:transparent;color:var(--ink)}
-  .btn.ghost:hover{background:var(--ink);color:var(--paper)}
-  .btn .arw{transition:transform .18s ease}
-  .btn:hover .arw{transform:translateX(3px)}
-
-  /* readout stats */
-  .readouts{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;
-    border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel)
-  }
-  .readout{padding:20px 20px 18px;border-right:1px solid var(--line);position:relative}
-  .readout:last-child{border-right:none}
-  .readout .k{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint)}
-  .readout .v{font-family:"Archivo",sans-serif;font-weight:700;font-size:34px;letter-spacing:-0.03em;line-height:1;margin-top:12px}
-  .readout .v small{font-size:16px;font-weight:600;color:var(--slate)}
-  .readout .u{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--slate);margin-top:8px}
-  @media(max-width:760px){.readouts{grid-template-columns:repeat(2,1fr)}.readout:nth-child(2){border-right:none}.readout:nth-child(1),.readout:nth-child(2){border-bottom:1px solid var(--line)}}
-
-  /* ---------- generic section ---------- */
-  section.block{padding:76px 0}
-  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
-  .sec-head .idx{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--oxblood);letter-spacing:.08em}
-  h2.sec-title{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-0.03em}
-  .sec-sub{color:var(--slate);max-width:640px;margin-top:14px;font-size:15.5px}
-
-  /* ---------- projects ---------- */
-  .nda-note{
-    display:flex;gap:12px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);
-    border-left:3px solid var(--oxblood);border-radius:var(--r);padding:15px 18px;margin:26px 0 44px;
-    font-size:13.5px;color:var(--slate);line-height:1.55
-  }
-  .nda-note .tag{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--oxblood);white-space:nowrap;padding-top:2px}
-
-  .project{border:1px solid var(--line);border-radius:8px;background:var(--panel);overflow:hidden;margin-bottom:34px}
-  .p-top{padding:26px 30px 4px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-  .p-id{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--faint);letter-spacing:.1em}
-  .p-title{font-size:26px;font-weight:700;margin:10px 0 6px;letter-spacing:-0.025em}
-  .p-kicker{color:var(--oxblood);font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.04em}
-  .p-stack{display:flex;flex-wrap:wrap;gap:7px;align-self:flex-start;max-width:340px;justify-content:flex-end}
-  .tagx{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--slate);border:1px solid var(--line-strong);border-radius:3px;padding:3px 8px;background:var(--panel-2)}
-
-  .p-body{padding:8px 30px 30px}
-  .p-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;margin-top:22px}
-  @media(max-width:900px){.p-grid{grid-template-columns:1fr;gap:26px}.p-stack{justify-content:flex-start;max-width:none}}
-  .field{margin-bottom:20px}
-  .field .lab{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--oxblood);margin-bottom:7px;display:flex;align-items:center;gap:8px}
-  .field .lab::before{content:"";width:14px;height:1px;background:var(--oxblood)}
-  .field p{margin:0;font-size:14.5px;color:var(--ink);line-height:1.6}
-  .field.muted p{color:var(--slate)}
-  ul.clean{margin:6px 0 0;padding:0;list-style:none}
-  ul.clean li{position:relative;padding-left:18px;font-size:14px;color:var(--slate);margin-bottom:7px;line-height:1.5}
-  ul.clean li::before{content:"→";position:absolute;left:0;color:var(--oxblood);font-family:"IBM Plex Mono",monospace;font-size:12px;top:1px}
-
-  /* code disclosure */
-  details.code{border:1px solid var(--line);border-radius:6px;background:#fff;margin-top:4px;overflow:hidden}
-  details.code summary{
-    cursor:pointer;list-style:none;padding:11px 15px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;
-    color:var(--ink);display:flex;align-items:center;gap:10px;background:var(--panel-2);border-bottom:1px solid transparent
-  }
-  details.code[open] summary{border-bottom:1px solid var(--line)}
-  details.code summary::-webkit-details-marker{display:none}
-  details.code summary .fname{color:var(--slate)}
-  details.code summary .plus{margin-left:auto;color:var(--faint);transition:transform .2s}
-  details.code[open] summary .plus{transform:rotate(45deg)}
-  details.code pre{margin:0;max-height:430px;overflow:auto}
-  details.code pre code{font-family:"IBM Plex Mono",monospace;font-size:12.5px;line-height:1.65;padding:16px 18px;display:block;background:#fff}
-  .code-cap{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);padding:9px 15px;border-top:1px solid var(--line);background:var(--panel-2)}
-
-  /* results panel */
-  .panelviz{background:var(--panel-2);border:1px solid var(--line);border-radius:6px;padding:18px 18px 14px}
-  .panelviz .ptitle{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);display:flex;justify-content:space-between;margin-bottom:14px}
-  .panelviz svg{width:100%;height:auto;display:block}
-  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--slate)}
-  .legend span{display:inline-flex;align-items:center;gap:6px}
-  .legend i{width:11px;height:3px;border-radius:2px;display:inline-block}
-  .metricrow{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:16px}
-  .metricrow .m{background:var(--panel);padding:14px 14px}
-  .metricrow .m .mk{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
-  .metricrow .m .mv{font-family:"Archivo",sans-serif;font-weight:700;font-size:23px;letter-spacing:-0.02em;margin-top:8px}
-  .metricrow .m .mv small{font-size:12px;color:var(--slate);font-weight:600}
-  .delta-up{color:var(--ok)}
-  .p-impact{margin-top:2px;padding:20px 30px;border-top:1px solid var(--line);background:var(--panel-2);display:flex;gap:14px;align-items:flex-start}
-  .p-impact .lab{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--oxblood);white-space:nowrap;padding-top:3px}
-  .p-impact p{margin:0;font-size:14.5px;color:var(--ink)}
-
-  svg text{font-family:"IBM Plex Mono",monospace}
-
-  /* ---------- experience timeline ---------- */
-  .tl{position:relative;margin-top:36px}
-  .tl-item{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:26px 0;border-top:1px solid var(--line)}
-  .tl-item:last-child{border-bottom:1px solid var(--line)}
-  .tl-when{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--slate)}
-  .tl-when .now{color:var(--oxblood)}
-  .tl-place{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--faint);margin-top:6px}
-  .tl-role{font-size:20px;font-weight:700;letter-spacing:-0.02em}
-  .tl-role span{color:var(--slate);font-weight:600;font-size:15px}
-  .tl-item ul{margin:12px 0 0}
-  @media(max-width:720px){.tl-item{grid-template-columns:1fr;gap:12px}}
-
-  /* ---------- skills ---------- */
-  .skgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel);margin-top:32px}
-  .skcell{padding:22px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .skcell:nth-child(2n){border-right:none}
-  .skcell h4{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--oxblood);font-weight:600;margin-bottom:12px}
-  .skcell .items{display:flex;flex-wrap:wrap;gap:7px}
-  .skcell .items span{font-size:13px;color:var(--ink);border:1px solid var(--line-strong);background:var(--panel-2);border-radius:3px;padding:4px 9px}
-  @media(max-width:640px){.skgrid{grid-template-columns:1fr}.skcell{border-right:none}}
-
-  /* ---------- meta row (edu / langs / interests) ---------- */
-  .meta{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
-  .metacard{border:1px solid var(--line);border-radius:6px;padding:22px 22px;background:var(--panel)}
-  .metacard h4{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--oxblood);margin-bottom:14px}
-  .metacard .big{font-size:18px;font-weight:700;letter-spacing:-0.02em;margin-bottom:4px}
-  .metacard .sub{font-size:13.5px;color:var(--slate)}
-  .metacard .lgrid{display:flex;flex-direction:column;gap:9px}
-  .lgrid .l{display:flex;justify-content:space-between;align-items:center;font-size:14px;border-bottom:1px dotted var(--line-strong);padding-bottom:8px}
-  .lgrid .l:last-child{border-bottom:none;padding-bottom:0}
-  .lgrid .l em{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:11px;color:var(--faint);letter-spacing:.06em}
-  .tagcloud{display:flex;flex-wrap:wrap;gap:7px}
-  .tagcloud span{font-size:12.5px;color:var(--slate);border:1px solid var(--line-strong);border-radius:100px;padding:4px 11px;background:var(--panel-2)}
-  @media(max-width:820px){.meta{grid-template-columns:1fr}}
-
-  /* ---------- contact ---------- */
-  .contact{background:var(--ink);color:var(--paper);border-radius:10px;padding:56px 48px;position:relative;overflow:hidden;margin-top:8px}
-  .contact .grid-bg2{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:radial-gradient(90% 120% at 90% 0%,#000,transparent 70%);mask-image:radial-gradient(90% 120% at 90% 0%,#000,transparent 70%)}
-  .contact-in{position:relative}
-  .contact h2{font-size:clamp(30px,5vw,48px);letter-spacing:-0.035em;max-width:640px}
-  .contact p{color:#C9C7C0;max-width:520px;margin:18px 0 30px;font-size:16px}
-  .clist{display:flex;flex-wrap:wrap;gap:14px}
-  .clink{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.22);border-radius:var(--r);padding:12px 18px;font-family:"IBM Plex Mono",monospace;font-size:13.5px;transition:.18s ease}
-  .clink:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
-  .clink.solid{background:var(--oxblood);border-color:var(--oxblood);color:#fff}
-  .clink.solid:hover{background:#fff;color:var(--oxblood)}
-
-  footer{padding:40px 0 60px;color:var(--faint)}
-  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:"IBM Plex Mono",monospace;font-size:12px}
-
-  /* reveal */
-  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
-  .reveal.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-
-  :focus-visible{outline:2px solid var(--oxblood);outline-offset:3px;border-radius:2px}
-
-  /* ---------- featured Notion architecture case ---------- */
-  .featured-project{border-color:var(--line-strong)}
-  .feature-ribbon{background:var(--ink);color:var(--paper);padding:9px 30px;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.11em;text-transform:uppercase;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .feature-ribbon span:last-child{color:#D7C5C7}
-  .arch-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:stretch;margin-top:18px}
-  .arch-node{background:var(--panel);border:1px solid var(--line-strong);padding:13px 10px;border-radius:5px;min-width:0}
-  .arch-node strong{font:600 12px "IBM Plex Mono",monospace;display:block;color:var(--oxblood);line-height:1.5}
-  .arch-node span{font-size:12px;color:var(--slate);display:block;margin-top:6px;line-height:1.45}
-  .arch-arrow{align-self:center;justify-self:center;color:var(--oxblood);font-size:19px}
-  .architecture-note{font:11.5px "IBM Plex Mono",monospace;color:var(--faint);margin-top:9px}
-  .demo-shell{border:1px solid var(--line-strong);border-radius:7px;overflow:hidden;background:#fff;margin-top:22px}
-  .demo-bar{background:var(--panel-2);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}
-  .demo-bar b{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.04em}
-  .demo-label{font:10px "IBM Plex Mono",monospace;color:var(--oxblood);border:1px solid var(--oxblood);border-radius:3px;padding:3px 6px;white-space:nowrap}
-  .demo-content{padding:18px}
-  .demo-form{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:end}
-  .demo-form label{display:block;font:11px "IBM Plex Mono",monospace;color:var(--slate);margin-bottom:7px}
-  .demo-form select{width:100%;background:#fff;border:1px solid var(--line-strong);border-radius:4px;padding:11px;font:13px "Inter",sans-serif;color:var(--ink)}
-  .demo-action{border:1px solid var(--oxblood);background:var(--oxblood);color:#fff;border-radius:4px;padding:11px 15px;font:12px "IBM Plex Mono",monospace;cursor:pointer;min-height:42px}
-  .demo-action:hover{background:var(--oxblood-2)}
-  .demo-action.secondary{background:#fff;color:var(--oxblood)}
-  .demo-action.secondary:hover{background:var(--panel-2)}
-  .demo-action:disabled{opacity:.5;cursor:not-allowed}
-  .demo-out{margin-top:16px;border:1px solid var(--line);background:var(--panel);border-radius:5px;padding:16px}
-  .demo-out[hidden]{display:none}
-  .demo-status{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-  .demo-pill{display:inline-block;padding:4px 8px;border-radius:3px;font:600 10px "IBM Plex Mono",monospace;background:#F3E3BD;color:#6A4A0B;text-transform:uppercase;letter-spacing:.04em}
-  .demo-pill.good{background:#DDEDE2;color:#245E3D}
-  .demo-pill.bad{background:#F2DDE0;color:#8D243B}
-  .demo-kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:13px 0}
-  .demo-kv dt{font:10px "IBM Plex Mono",monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
-  .demo-kv dd{font-size:13px;line-height:1.55;margin:5px 0 0}
-  .demo-review{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-  .audit-list{font:11.5px "IBM Plex Mono",monospace;color:var(--slate);line-height:1.7;list-style:none;padding:0;margin:12px 0 0}
-  .audit-list li{border-top:1px solid var(--line);padding:7px 0}
-  .architecture-legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-  .architecture-legend span{font:11px "IBM Plex Mono",monospace;padding:4px 8px;border:1px solid var(--line);border-radius:3px;background:var(--panel)}
-  @media(max-width:860px){.arch-flow{grid-template-columns:1fr}.arch-arrow{transform:rotate(90deg)}.demo-kv{grid-template-columns:1fr}.demo-form{grid-template-columns:1fr}.feature-ribbon{padding:10px 18px}}
-
-</style>
-</head>
-<body>
-
-<!-- ============ NAV ============ -->
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a href="#top" class="brand"><span class="dot"></span>YOOSEOB&nbsp;JUNG</a>
-    <button class="menu-btn mono" id="menuBtn" aria-expanded="false" aria-controls="navlinks">menu</button>
-    <nav class="nav-links" id="navlinks">
-      <a href="#work">work</a>
-      <a href="#experience">experience</a>
-      <a href="#skills">skills</a>
-      <a href="#about">about</a>
-      <a href="#contact" class="nav-cta">Get in touch</a>
-    </nav>
-  </div>
-</header>
-
-<!-- ============ HERO ============ -->
-<a id="top"></a>
-<section class="hero">
-  <div class="grid-bg"></div>
-  <div class="wrap hero-inner">
-    <div class="loc">
-      <span class="chip"><span class="live"></span>Singapore, United States</span>
-      <span class="chip">Data · Product · AI Evaluation</span>
-    </div>
-    <p class="eyebrow" style="margin-bottom:18px">Analyst / Tufts Mathematics '24</p>
-    <h1 class="name">YooSeob&nbsp;Jung</h1>
-    <p class="thesis">I turn ambiguous problems into <b>measured, shippable systems</b> — define the success metric upfront, build the pipeline, and hold the result accountable. Currently working in AI Analytics as a Data Analyst at Apple. </p>
-    <div class="hero-actions">
-      <a href="#work" class="btn primary">See selected work <span class="arw">→</span></a>
-      <a href="#contact" class="btn ghost">Contact</a>
-    </div>
-
-    <div class="readouts" aria-label="Career readouts">
-      <div class="readout"><div class="k">Markets shipped</div><div class="v">6</div><div class="u">CJK + APAC, end-to-end</div></div>
-      <div class="readout"><div class="k">Production ops</div><div class="v">10<small> mo</small></div><div class="u">0 critical failures</div></div>
-      <div class="readout"><div class="k">Domains delivered</div><div class="v">AI · Health · Growth</div><div class="u">eval · risk · retention</div></div>
-      <div class="readout"><div class="k">Languages</div><div class="v">EN · KO</div><div class="u">native · bilingual delivery</div></div>
-    </div>
-  </div>
-</section>
-
-<div class="wrap"><div class="rule"></div></div>
-
-<!-- ============ WORK ============ -->
-<section class="block" id="work">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="idx">§ 01</span>
-      <h2 class="sec-title">Selected work</h2>
-    </div>
-    <p class="sec-sub">Five case studies spanning AI-native workflow architecture, LLM evaluation, risk modeling, growth analytics, and reliable data pipelines.</p>
-
-    <div class="nda-note reveal">
-      <span class="tag">NDA&nbsp;/&nbsp;note</span>
-      <div>Client work is confidential, so these are <b>representative builds</b> reconstructed on <b>public or synthetic data</b>. They mirror the class of problem and technical approach from my roles — not the proprietary systems, data, or figures themselves. Every number below is measured on the demonstration dataset described in each case.</div>
-    </div>
-
-
-    <!-- FEATURED PORTFOLIO CONCEPT: honest, interactive simulation; no live Notion account connected -->
-    <article class="project featured-project reveal" id="notion-ai-case">
-      <div class="feature-ribbon"><span>Featured architecture case study · CASE 05</span><span>Interactive concept / synthetic data</span></div>
-      <div class="p-top">
-        <div>
-          <div class="p-id">ENTERPRISE AI WORKFLOW · NOTION-NATIVE DESIGN</div>
-          <h3 class="p-title">Enterprise AI Knowledge &amp; Request Management</h3>
-          <div class="p-kicker">A governed operating layer for internal requests, knowledge, and AI-assisted triage</div>
-        </div>
-        <div class="p-stack">
-          <span class="tagx">Notion workspace design</span><span class="tagx">Notion API architecture</span>
-          <span class="tagx">AI agent design</span><span class="tagx">Human-in-the-loop</span><span class="tagx">RBAC</span>
-        </div>
-      </div>
-      <div class="p-body">
-        <div class="field">
-          <div class="lab">Problem / customer discovery</div>
-          <p>Imagine a Korean enterprise where employee requests are scattered across chat, email, and undocumented team processes. People cannot find the right policy, requests lack clear owners, and sensitive cases are escalated inconsistently. The goal is to make <b>Notion the operating layer</b> for knowledge and request tracking, while preserving external systems of record and human approval for consequential actions.</p>
-        </div>
-        <div class="p-grid">
-          <div>
-            <div class="field muted">
-              <div class="lab">Solution &amp; architectural decisions</div>
-              <ul class="clean">
-                <li><b>Discovery:</b> map request categories, existing systems, current pain points, stakeholder roles, SLAs, and adoption barriers; define future-state workflow and success criteria.</li>
-                <li><b>Notion data model:</b> Requests, Knowledge Articles, Teams, and Decisions databases with relations, ownership, lifecycle status, and source-of-truth rules.</li>
-                <li><b>AI-assisted triage:</b> proposed agent classifies intent, retrieves approved knowledge, drafts a grounded response, and recommends an owner; unsupported or high-risk actions require human review.</li>
-                <li><b>Governance:</b> role-based workspace permissions, least-privilege integration tokens, restricted knowledge access, audit events, and explicit approval gates.</li>
-                <li><b>Integration boundary:</b> use Notion for collaboration and task state; retain HR, ticketing, and identity systems as authoritative sources where needed, connecting via supported APIs.</li>
-                <li><b>Launch &amp; adoption:</b> propose pilot champions, phased rollout, operating runbooks, and measures for cycle time, deflection, usage, and escalation quality.</li>
-              </ul>
-            </div>
-          </div>
-          <div>
-            <div class="field"><div class="lab">Target architecture · conceptual</div></div>
-            <div class="panelviz" style="padding:16px">
-              <div class="ptitle"><span>Control flow</span><span>human approval required</span></div>
-              <div class="arch-flow" style="grid-template-columns:1fr">
-                <div class="arch-node"><strong>01 / Intake</strong><span>Notion Requests database · request form · category / priority</span></div>
-                <div class="arch-arrow">↓</div>
-                <div class="arch-node"><strong>02 / Retrieval + planning</strong><span>Policy-scoped knowledge lookup · classification · owner recommendation</span></div>
-                <div class="arch-arrow">↓</div>
-                <div class="arch-node"><strong>03 / Guardrails</strong><span>Permission check · evidence requirement · sensitive-data filter</span></div>
-                <div class="arch-arrow">↓</div>
-                <div class="arch-node"><strong>04 / Human decision</strong><span>Approve / revise / reject before final updates or external actions</span></div>
-                <div class="arch-arrow">↓</div>
-                <div class="arch-node"><strong>05 / Outcome + audit</strong><span>Request status · decision log · owner handoff · evaluation feedback</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="architecture-legend" aria-label="Architecture scope">
-          <span>Notion owns: knowledge + requests</span><span>External systems own: identity + HR records</span>
-          <span>Human owns: approvals + exceptions</span>
-        </div>
-        <div class="demo-shell" id="requestDemo">
-          <div class="demo-bar"><b>WORKFLOW SANDBOX / request triage</b><span class="demo-label">LOCAL RULE-BASED SIMULATION</span></div>
-          <div class="demo-content">
-            <p style="margin:0 0 15px;font-size:13px;color:var(--slate)">Try three illustrative requests. The demo runs entirely in your browser using predefined synthetic scenarios—<b>no Notion API, LLM, database, or real employee records are connected.</b> It demonstrates workflow states and the approval boundary, not a deployed agent.</p>
-            <div class="demo-form">
-              <div><label for="requestScenario">Select a synthetic enterprise request</label>
-                <select id="requestScenario">
-                  <option value="access">Grant a new hire access to team documentation</option>
-                  <option value="policy">Find the approved business-travel reimbursement policy</option>
-                  <option value="sensitive">Export employee salary records to an external vendor</option>
-                </select>
-              </div>
-              <button type="button" class="demo-action" id="demoRun">Evaluate request →</button>
-            </div>
-            <div id="demoOutput" class="demo-out" hidden aria-live="polite">
-              <div class="demo-status"><strong id="demoHeading" style="font-size:14px"></strong><span class="demo-pill" id="demoPill">PENDING REVIEW</span></div>
-              <dl class="demo-kv">
-                <div><dt>Category / suggested owner</dt><dd id="demoOwner"></dd></div>
-                <div><dt>Knowledge evidence</dt><dd id="demoEvidence"></dd></div>
-                <div><dt>Guardrail / rationale</dt><dd id="demoGuardrail"></dd></div>
-                <div><dt>Proposed next step</dt><dd id="demoNext"></dd></div>
-              </dl>
-              <div class="demo-review" id="demoReview">
-                <button type="button" class="demo-action" id="demoApprove">Approve recommendation</button>
-                <button type="button" class="demo-action secondary" id="demoReject">Reject / escalate</button>
-              </div>
-              <div style="margin-top:18px;font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.08em;color:var(--slate)">ILLUSTRATIVE AUDIT TRAIL</div>
-              <ul class="audit-list" id="demoAudit"></ul>
-            </div>
-          </div>
-        </div>
-        <details class="code" style="margin-top:20px">
-          <summary>▹ <span class="fname">agent_policy.py</span> — proposed permission-aware decision gate<span class="plus">+</span></summary>
-<pre><code class="language-python"># Reference pseudocode for a future Python / Notion API implementation.
-# Not executed by the browser sandbox above.
-def route_request(request, actor, approved_knowledge):
-    assert actor.is_authenticated
-    sources = [doc for doc in approved_knowledge
-               if actor.can_read(doc) and doc.is_current]
-    draft = classify_and_draft(request, sources)
-    if not draft.citations or request.contains_sensitive_data:
-        return create_review_task(request, reason="review_required")
-    if draft.proposes_external_write or draft.access_change:
-        return create_review_task(request, reason="approval_required")
-    return save_suggested_response(request, draft)  # not auto-send
-
-# Production design: use server-side OAuth/token storage, verified
-# Notion permissions, idempotency keys, and auditable approval events.</code></pre>
-          <div class="code-cap">Architectural illustration, not a connected integration or deployed production code.</div>
-        </details>
-      </div>
-      <div class="p-impact">
-        <span class="lab">Deliverable</span>
-        <p><b>Reference architecture + interactive workflow prototype.</b> This personal concept demonstrates enterprise discovery, Notion data modeling, AI-agent guardrails, human-in-the-loop controls, system boundaries, and adoption planning. <b>No production deployment, user-adoption results, or business-impact metrics are claimed.</b></p>
-      </div>
-    </article>
-
-    <!-- PROJECT 01 -->
-    <article class="project reveal">
-      <div class="p-top">
-        <div>
-          <div class="p-id">CASE 01</div>
-          <div class="p-title">LinguaSort</div>
-          <div class="p-kicker">Multilingual LLM classification + evaluation harness</div>
-        </div>
-        <div class="p-stack">
-          <span class="tagx">Python</span><span class="tagx">GPT-4o</span><span class="tagx">Gemini</span>
-          <span class="tagx">structured output</span><span class="tagx">eval harness</span><span class="tagx">CI gate</span>
-        </div>
-      </div>
-      <div class="p-body">
-        <div class="field">
-          <div class="lab">Problem</div>
-          <p>A consumer app routes support and review text written in English, Korean, Japanese, and Chinese into issue categories. The rules-based router quietly misclassified CJK text, sending complaints to the wrong queues. I needed an LLM classifier <em>and</em> an evaluation harness that measures accuracy per language and blocks regressions before release.</p>
-        </div>
-        <div class="p-grid">
-          <div>
-            <div class="field muted">
-              <div class="lab">Approach</div>
-              <ul class="clean">
-                <li>Called GPT-4o / Gemini with JSON-schema structured output to tag each message with <em>intent</em> + <em>severity</em>.</li>
-                <li>Built a 1,200-item human-labeled golden set, stratified by language, as ground truth.</li>
-                <li>Ran per-language accuracy + confusion analysis: CJK trailed EN by ~14 pts — the few-shot exemplars were English-centric and honorifics broke intent detection.</li>
-                <li>Fixed with language-adaptive exemplars + a script-detection pre-router; added a CI gate that fails the build if any language drops &gt;2 pts.</li>
-              </ul>
-            </div>
-            <details class="code">
-              <summary>▹ <span class="fname">classify.py</span> — structured classification + per-language eval<span class="plus">+</span></summary>
+    <article id="case-01" class="case reveal" data-filter="ai" tabindex="-1">
+      <div class="case-topline"><span class="micro">01 / AI QUALITY SYSTEMS</span><span class="case-num">01 / 04</span></div>
+      <div class="case-header"><div><p class="case-eyebrow">Multilingual evaluation architecture</p><h3>LinguaSort</h3><p class="case-headline">Reliable AI requires measurable quality, not just a model call.</p></div><div class="case-tags"><span>LLM APIs</span><span>Python</span><span>JSON Schema</span><span>Evaluation gates</span><span>Multilingual QA</span></div></div>
+      <p class="case-description">An enterprise-grade blueprint for routing multilingual customer messages reliably across English, Korean, Japanese, and Chinese. The central architecture problem is maintaining quality and consistent escalation as markets scale.</p>
+      <div class="case-layout"><div class="case-narrative">
+        <div class="section-label">01 — Client problem</div><p>A client-facing support workflow misroutes CJK messages when an English-centric classifier encounters honorifics, mixed scripts and unfamiliar intent patterns.</p>
+        <div class="section-label">02 — Solution approach</div><ol class="solution-steps"><li>Define interface contracts for intent, severity and language; validate model output against an explicit JSON schema.</li><li>Use language-aware examples and a labeled evaluation set to isolate per-locale failure modes.</li><li>Introduce release quality gates and human review for low-confidence or invalid outputs.</li></ol>
+        <div class="section-label">03 — The Meta connection</div><p class="role-relevance">Meta alignment / AI quality reviews · responsible AI · API integration · production troubleshooting</p>
+        <div class="demo-facts"><span>4 languages</span><span>1,200 synthetic labels</span><span>Human review design</span></div>
+      </div><div class="case-visual"><div class="visual-top"><span class="micro">SYSTEM READOUT / Per-language quality</span><span class="signal-dot"></span></div><div>
+<div class="field">
+<div class="lab">Result</div>
+</div>
+<div class="panelviz">
+<div class="ptitle"><span>Per-language accuracy</span><span>golden set n=1,200</span></div>
+<svg aria-label="Grouped bar chart of per-language classification accuracy, baseline versus language-adaptive." role="img" viewbox="0 0 560 260">
+<!-- gridlines -->
+<g stroke="var(--line)" stroke-width="1">
+<line x1="52" x2="540" y1="30" y2="30"></line>
+<line x1="52" x2="540" y1="80" y2="80"></line>
+<line x1="52" x2="540" y1="130" y2="130"></line>
+<line x1="52" x2="540" y1="180" y2="180"></line>
+<line x1="52" x2="540" y1="205" y2="205"></line>
+</g>
+<g fill="var(--faint)" font-size="10" text-anchor="end">
+<text x="46" y="34">100</text><text x="46" y="84">75</text>
+<text x="46" y="134">50</text><text x="46" y="184">25</text>
+</g>
+<!-- baseline (graphite) + adaptive (oxblood): scale 25pt=50px, 0 at y=205 -->
+<!-- EN 94/95 -->
+<rect fill="var(--graphite)" height="188" width="26" x="72" y="17"></rect>
+<rect fill="var(--oxblood)" height="190" width="26" x="100" y="15"></rect>
+<!-- KO 79/92 -->
+<rect fill="var(--graphite)" height="158" width="26" x="190" y="47"></rect>
+<rect fill="var(--oxblood)" height="184" width="26" x="218" y="21"></rect>
+<!-- JA 81/93 -->
+<rect fill="var(--graphite)" height="162" width="26" x="308" y="43"></rect>
+<rect fill="var(--oxblood)" height="186" width="26" x="336" y="19"></rect>
+<!-- ZH 80/90 -->
+<rect fill="var(--graphite)" height="160" width="26" x="426" y="45"></rect>
+<rect fill="var(--oxblood)" height="180" width="26" x="454" y="25"></rect>
+<!-- value labels -->
+<g fill="var(--oxblood)" font-size="10" font-weight="600" text-anchor="middle">
+<text x="113" y="9">95</text><text x="231" y="15">92</text>
+<text x="349" y="13">93</text><text x="467" y="19">90</text>
+</g>
+<g fill="var(--slate)" font-size="10" text-anchor="middle">
+<text x="85" y="11">94</text><text x="203" y="41">79</text>
+<text x="321" y="37">81</text><text x="439" y="39">80</text>
+</g>
+<!-- axis -->
+<line stroke="var(--ink)" stroke-width="1.4" x1="52" x2="540" y1="205" y2="205"></line>
+<g fill="var(--slate)" font-size="12" font-weight="600" text-anchor="middle">
+<text x="99" y="224">EN</text><text x="217" y="224">KO</text>
+<text x="335" y="224">JA</text><text x="453" y="224">ZH</text>
+</g>
+</svg>
+<div class="legend">
+<span><i style="background:var(--graphite)"></i>Baseline router</span>
+<span><i style="background:var(--oxblood)"></i>Language-adaptive</span>
+</div>
+</div>
+<div class="metricrow">
+<div class="m"><div class="mk">Macro-F1</div><div class="mv">0.93 <small class="delta-up">▲ .10</small></div></div>
+<div class="m"><div class="mk">CJK mis-routes</div><div class="mv">−61<small>%</small></div></div>
+<div class="m"><div class="mk">Regressions caught</div><div class="mv">2</div></div>
+</div>
+</div><p class="visual-note">Charts and metrics below are illustrative demonstration outputs, not reported Apple production figures.</p></div></div>
+      <div class="code-wrap"><details class="code">
+<summary>▹ <span class="fname">classify.py</span> — structured classification + per-language eval<span class="plus">+</span></summary>
 <pre><code class="language-python">from pydantic import BaseModel
 from enum import Enum
 import anthropic, json, collections
@@ -512,9 +108,9 @@ class Label(BaseModel):
 
 SCHEMA = Label.model_json_schema()
 
-def classify(text: str, exemplars: list[dict]) -> Label:
-    """Language-adaptive few-shot -> strict JSON label."""
-    shots = "\n".join(f"[{e['lang']}] {e['text']} -> {e['label']}"
+def classify(text: str, exemplars: list[dict]) -&gt; Label:
+    """Language-adaptive few-shot -&gt; strict JSON label."""
+    shots = "\n".join(f"[{e['lang']}] {e['text']} -&gt; {e['label']}"
                       for e in exemplars)
     prompt = (f"Classify the message. Return ONLY JSON "
               f"matching this schema:\n{json.dumps(SCHEMA)}\n\n"
@@ -522,7 +118,7 @@ def classify(text: str, exemplars: list[dict]) -> Label:
     raw = call_model(prompt)                 # GPT-4o / Gemini wrapper
     return Label(**json.loads(strip_fences(raw)))
 
-def eval_by_language(gold: list[dict], exemplars_for) -> dict:
+def eval_by_language(gold: list[dict], exemplars_for) -&gt; dict:
     hits = collections.Counter(); tot = collections.Counter()
     for row in gold:
         pred = classify(row["text"], exemplars_for(row["lang"]))
@@ -530,115 +126,80 @@ def eval_by_language(gold: list[dict], exemplars_for) -> dict:
         hits[row["lang"]] += int(pred.intent == row["intent"])
     return {lang: round(hits[lang] / tot[lang], 3) for lang in tot}
 
-# CI gate: block deploy on any per-language regression > 2pts
-def gate(curr: dict, baseline: dict, tol: float = 0.02) -> bool:
+# CI gate: block deploy on any per-language regression &gt; 2pts
+def gate(curr: dict, baseline: dict, tol: float = 0.02) -&gt; bool:
     drops = {l: baseline[l] - curr[l] for l in curr
-             if baseline[l] - curr[l] > tol}
+             if baseline[l] - curr[l] &gt; tol}
     assert not drops, f"Accuracy regression: {drops}"
     return True
 </code></pre>
-              <div class="code-cap">Excerpt · full harness runs the golden set nightly and posts a per-language scorecard to CI.</div>
-            </details>
-          </div>
-
-          <div>
-            <div class="field">
-              <div class="lab">Result</div>
-            </div>
-            <div class="panelviz">
-              <div class="ptitle"><span>Per-language accuracy</span><span>golden set n=1,200</span></div>
-              <svg viewBox="0 0 560 260" role="img" aria-label="Grouped bar chart of per-language classification accuracy, baseline versus language-adaptive.">
-                <!-- gridlines -->
-                <g stroke="var(--line)" stroke-width="1">
-                  <line x1="52" y1="30" x2="540" y2="30"/>
-                  <line x1="52" y1="80" x2="540" y2="80"/>
-                  <line x1="52" y1="130" x2="540" y2="130"/>
-                  <line x1="52" y1="180" x2="540" y2="180"/>
-                  <line x1="52" y1="205" x2="540" y2="205"/>
-                </g>
-                <g fill="var(--faint)" font-size="10" text-anchor="end">
-                  <text x="46" y="34">100</text><text x="46" y="84">75</text>
-                  <text x="46" y="134">50</text><text x="46" y="184">25</text>
-                </g>
-                <!-- baseline (graphite) + adaptive (oxblood): scale 25pt=50px, 0 at y=205 -->
-                <!-- EN 94/95 -->
-                <rect x="72"  y="17"  width="26" height="188" fill="var(--graphite)"/>
-                <rect x="100" y="15"  width="26" height="190" fill="var(--oxblood)"/>
-                <!-- KO 79/92 -->
-                <rect x="190" y="47"  width="26" height="158" fill="var(--graphite)"/>
-                <rect x="218" y="21"  width="26" height="184" fill="var(--oxblood)"/>
-                <!-- JA 81/93 -->
-                <rect x="308" y="43"  width="26" height="162" fill="var(--graphite)"/>
-                <rect x="336" y="19"  width="26" height="186" fill="var(--oxblood)"/>
-                <!-- ZH 80/90 -->
-                <rect x="426" y="45"  width="26" height="160" fill="var(--graphite)"/>
-                <rect x="454" y="25"  width="26" height="180" fill="var(--oxblood)"/>
-                <!-- value labels -->
-                <g font-size="10" text-anchor="middle" fill="var(--oxblood)" font-weight="600">
-                  <text x="113" y="9">95</text><text x="231" y="15">92</text>
-                  <text x="349" y="13">93</text><text x="467" y="19">90</text>
-                </g>
-                <g font-size="10" text-anchor="middle" fill="var(--slate)">
-                  <text x="85" y="11">94</text><text x="203" y="41">79</text>
-                  <text x="321" y="37">81</text><text x="439" y="39">80</text>
-                </g>
-                <!-- axis -->
-                <line x1="52" y1="205" x2="540" y2="205" stroke="var(--ink)" stroke-width="1.4"/>
-                <g fill="var(--slate)" font-size="12" text-anchor="middle" font-weight="600">
-                  <text x="99" y="224">EN</text><text x="217" y="224">KO</text>
-                  <text x="335" y="224">JA</text><text x="453" y="224">ZH</text>
-                </g>
-              </svg>
-              <div class="legend">
-                <span><i style="background:var(--graphite)"></i>Baseline router</span>
-                <span><i style="background:var(--oxblood)"></i>Language-adaptive</span>
-              </div>
-            </div>
-            <div class="metricrow">
-              <div class="m"><div class="mk">Macro-F1</div><div class="mv">0.93 <small class="delta-up">▲ .10</small></div></div>
-              <div class="m"><div class="mk">CJK mis-routes</div><div class="mv">−61<small>%</small></div></div>
-              <div class="m"><div class="mk">Regressions caught</div><div class="mv">2</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="p-impact">
-        <span class="lab">Impact</span>
-        <p>At the demo dataset's volume, cutting CJK mis-routes translates to roughly <b>1,900 analyst-hours/year</b> not spent re-triaging, and the CI gate turned "did accuracy quietly regress?" from a post-incident question into a build-time check.</p>
-      </div>
+<div class="code-cap">Illustrative technical excerpt; some helper functions and surrounding infrastructure are omitted.</div>
+</details></div>
     </article>
 
-    <!-- PROJECT 02 -->
-    <article class="project reveal">
-      <div class="p-top">
-        <div>
-          <div class="p-id">CASE 02</div>
-          <div class="p-title">ReadmitLens</div>
-          <div class="p-kicker">30-day hospital readmission risk on an open dataset</div>
-        </div>
-        <div class="p-stack">
-          <span class="tagx">Python</span><span class="tagx">pandas</span><span class="tagx">scikit-learn</span>
-          <span class="tagx">gradient boosting</span><span class="tagx">grouped CV</span><span class="tagx">calibration</span>
-        </div>
-      </div>
-      <div class="p-body">
-        <div class="field">
-          <div class="lab">Problem</div>
-          <p>Which diabetic inpatients are most likely to return within 30 days — and where is the rate anomalously high? Built on the public <em>UCI "Diabetes 130-US hospitals"</em> dataset (~101k encounters) so the methodology is fully reproducible.</p>
-        </div>
-        <div class="p-grid">
-          <div>
-            <div class="field muted">
-              <div class="lab">Approach</div>
-              <ul class="clean">
-                <li>Cleaned + encoded encounters; engineered features from prior inpatient visits, diagnosis count, A1C result, and discharge disposition.</li>
-                <li>Trained gradient-boosted trees with <em>patient-grouped</em> cross-validation to prevent the same patient leaking across folds.</li>
-                <li>Calibrated probabilities (isotonic) so a "30% risk" score means what it says — critical for triage thresholds.</li>
-                <li>Subgroup scan surfaced an elevated readmission rate for emergency admissions discharged to short-term care.</li>
-              </ul>
-            </div>
-            <details class="code">
-              <summary>▹ <span class="fname">readmit_model.py</span> — leakage-safe training + calibration<span class="plus">+</span></summary>
+    <article id="case-02" class="case reveal" data-filter="architecture" tabindex="-1">
+      <div class="case-topline"><span class="micro">02 / DECISION SYSTEMS</span><span class="case-num">02 / 04</span></div>
+      <div class="case-header"><div><p class="case-eyebrow">Risk modeling and stakeholder decisions</p><h3>ReadmitLens</h3><p class="case-headline">From prediction to a decision a team can actually operate.</p></div><div class="case-tags"><span>Python</span><span>SQL concepts</span><span>Calibration</span><span>Data quality</span><span>Decision support</span></div></div>
+      <p class="case-description">An applied healthcare analytics case study reframed around integration-ready decision support: trustworthy data, interpretable risk rankings, calibrated thresholds and operational handoff.</p>
+      <div class="case-layout"><div class="case-narrative">
+        <div class="section-label">01 — Client problem</div><p>Care-management teams need to prioritize limited follow-up capacity while avoiding data leakage, misleading scores and poorly defined intervention thresholds.</p>
+        <div class="section-label">02 — Solution approach</div><ol class="solution-steps"><li>Normalize source fields and define stable feature contracts across an open healthcare dataset.</li><li>Use patient-grouped validation and calibrated probabilities to make risk estimates useful for capacity planning.</li><li>Describe model limitations, human review decisions and what a production integration would require.</li></ol>
+        <div class="section-label">03 — The Meta connection</div><p class="role-relevance">Meta alignment / system design · responsible AI · communicating technical tradeoffs</p>
+        <div class="demo-facts"><span>Open UCI data</span><span>Patient-grouped CV</span><span>Threshold design</span></div>
+      </div><div class="case-visual"><div class="visual-top"><span class="micro">SYSTEM READOUT / Calibrated risk</span><span class="signal-dot"></span></div><div>
+<div class="field"><div class="lab">Result</div></div>
+<div class="panelviz">
+<div class="ptitle"><span>ROC curve · AUC 0.681</span><span>grouped 5-fold</span></div>
+<svg aria-label="ROC curve above the diagonal with area under curve 0.681." role="img" viewbox="0 0 300 240">
+<g stroke="var(--line)" stroke-width="1">
+<line x1="40" x2="40" y1="20" y2="200"></line>
+<line x1="40" x2="280" y1="200" y2="200"></line>
+<line opacity=".6" x1="100" x2="100" y1="20" y2="200"></line>
+<line opacity=".6" x1="160" x2="160" y1="20" y2="200"></line>
+<line opacity=".6" x1="220" x2="220" y1="20" y2="200"></line>
+</g>
+<line stroke="var(--faint)" stroke-dasharray="4 4" stroke-width="1" x1="40" x2="280" y1="200" y2="20"></line>
+<path d="M40 200 C 90 120, 150 70, 210 45 S 265 25, 280 20" fill="none" stroke="var(--oxblood)" stroke-width="2.4"></path>
+<path d="M40 200 C 90 120, 150 70, 210 45 S 265 25, 280 20 L280 200 Z" fill="var(--oxblood)" opacity="0.06"></path>
+<g fill="var(--faint)" font-size="9">
+<text text-anchor="end" x="34" y="204">0</text>
+<text text-anchor="end" x="34" y="24">1</text>
+<text text-anchor="middle" x="280" y="215">FPR 1.0</text>
+</g>
+<text fill="var(--oxblood)" font-size="10" font-weight="600" transform="rotate(-20 150 120)" x="150" y="120">model</text>
+</svg>
+</div>
+<div class="panelviz" style="margin-top:16px">
+<div class="ptitle"><span>Feature importance</span><span>gain</span></div>
+<svg aria-label="Horizontal bar chart of top feature importances." role="img" viewbox="0 0 300 168">
+<g fill="var(--slate)" font-size="9.5" text-anchor="end">
+<text x="118" y="20">prior inpatient</text>
+<text x="118" y="46"># diagnoses</text>
+<text x="118" y="72">discharge disp.</text>
+<text x="118" y="98"># medications</text>
+<text x="118" y="124">time in hosp.</text>
+<text x="118" y="150">A1C result</text>
+</g>
+<g fill="var(--oxblood)">
+<rect height="12" width="150" x="124" y="12"></rect>
+<rect height="12" width="118" x="124" y="38"></rect>
+<rect height="12" width="96" x="124" y="64"></rect>
+</g>
+<g fill="var(--graph)">
+<rect height="12" width="70" x="124" y="90"></rect>
+<rect height="12" width="52" x="124" y="116"></rect>
+<rect height="12" width="38" x="124" y="142"></rect>
+</g>
+</svg>
+</div>
+<div class="metricrow">
+<div class="m"><div class="mk">ROC-AUC</div><div class="mv">0.681</div></div>
+<div class="m"><div class="mk">Top-decile lift</div><div class="mv">2.8<small>×</small></div></div>
+<div class="m"><div class="mk">Calibration err</div><div class="mv">0.03</div></div>
+</div>
+</div><p class="visual-note">Public-data modeling demonstration. Not a clinical deployment or a production decision engine.</p></div></div>
+      <div class="code-wrap"><details class="code">
+<summary>▹ <span class="fname">readmit_model.py</span> — leakage-safe training + calibration<span class="plus">+</span></summary>
 <pre><code class="language-python">import pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.calibration import CalibratedClassifierCV
@@ -646,7 +207,7 @@ from sklearn.model_selection import StratifiedGroupKFold, cross_val_predict
 from sklearn.metrics import roc_auc_score
 
 df = load_uci_diabetes()                     # ~101k encounters
-df["y"] = (df["readmitted"] == "<30").astype(int)
+df["y"] = (df["readmitted"] == "&lt;30").astype(int)
 
 FEATURES = ["num_inpatient_prior", "num_diagnoses", "num_medications",
             "a1c_result", "discharge_disposition", "admission_type",
@@ -663,108 +224,71 @@ cv = StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=7)
 proba = cross_val_predict(model, X, y, groups=groups,
                           cv=cv, method="predict_proba")[:, 1]
 
-print("ROC-AUC:", round(roc_auc_score(y, proba), 3))   # -> 0.681
+print("ROC-AUC:", round(roc_auc_score(y, proba), 3))   # -&gt; 0.681
 df["risk"] = proba
-top_decile = df[df.risk >= df.risk.quantile(0.90)]
+top_decile = df[df.risk &gt;= df.risk.quantile(0.90)]
 print("share of readmits captured:", round(top_decile.y.mean() /
                                            df.y.mean(), 2), "x lift")
 </code></pre>
-              <div class="code-cap">Honest ceiling: this dataset tops out around 0.68 AUC — the value is in ranking + calibration for triage, not a heroic score.</div>
-            </details>
-          </div>
-
-          <div>
-            <div class="field"><div class="lab">Result</div></div>
-            <div class="panelviz">
-              <div class="ptitle"><span>ROC curve · AUC 0.681</span><span>grouped 5-fold</span></div>
-              <svg viewBox="0 0 300 240" role="img" aria-label="ROC curve above the diagonal with area under curve 0.681.">
-                <g stroke="var(--line)" stroke-width="1">
-                  <line x1="40" y1="20" x2="40" y2="200"/>
-                  <line x1="40" y1="200" x2="280" y2="200"/>
-                  <line x1="100" y1="20" x2="100" y2="200" opacity=".6"/>
-                  <line x1="160" y1="20" x2="160" y2="200" opacity=".6"/>
-                  <line x1="220" y1="20" x2="220" y2="200" opacity=".6"/>
-                </g>
-                <line x1="40" y1="200" x2="280" y2="20" stroke="var(--faint)" stroke-width="1" stroke-dasharray="4 4"/>
-                <path d="M40 200 C 90 120, 150 70, 210 45 S 265 25, 280 20"
-                      fill="none" stroke="var(--oxblood)" stroke-width="2.4"/>
-                <path d="M40 200 C 90 120, 150 70, 210 45 S 265 25, 280 20 L280 200 Z"
-                      fill="var(--oxblood)" opacity="0.06"/>
-                <g fill="var(--faint)" font-size="9">
-                  <text x="34" y="204" text-anchor="end">0</text>
-                  <text x="34" y="24" text-anchor="end">1</text>
-                  <text x="280" y="215" text-anchor="middle">FPR 1.0</text>
-                </g>
-                <text x="150" y="120" font-size="10" fill="var(--oxblood)" font-weight="600" transform="rotate(-20 150 120)">model</text>
-              </svg>
-            </div>
-            <div class="panelviz" style="margin-top:16px">
-              <div class="ptitle"><span>Feature importance</span><span>gain</span></div>
-              <svg viewBox="0 0 300 168" role="img" aria-label="Horizontal bar chart of top feature importances.">
-                <g font-size="9.5" fill="var(--slate)" text-anchor="end">
-                  <text x="118" y="20">prior inpatient</text>
-                  <text x="118" y="46"># diagnoses</text>
-                  <text x="118" y="72">discharge disp.</text>
-                  <text x="118" y="98"># medications</text>
-                  <text x="118" y="124">time in hosp.</text>
-                  <text x="118" y="150">A1C result</text>
-                </g>
-                <g fill="var(--oxblood)">
-                  <rect x="124" y="12" width="150" height="12"/>
-                  <rect x="124" y="38" width="118" height="12"/>
-                  <rect x="124" y="64" width="96"  height="12"/>
-                </g>
-                <g fill="var(--graph)">
-                  <rect x="124" y="90"  width="70" height="12"/>
-                  <rect x="124" y="116" width="52" height="12"/>
-                  <rect x="124" y="142" width="38" height="12"/>
-                </g>
-              </svg>
-            </div>
-            <div class="metricrow">
-              <div class="m"><div class="mk">ROC-AUC</div><div class="mv">0.681</div></div>
-              <div class="m"><div class="mk">Top-decile lift</div><div class="mv">2.8<small>×</small></div></div>
-              <div class="m"><div class="mk">Calibration err</div><div class="mv">0.03</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="p-impact">
-        <span class="lab">Impact</span>
-        <p>The top two risk deciles capture the majority of 30-day readmissions, so a care-management team can concentrate finite follow-up capacity where it changes outcomes — and the anomalous subgroup gives ops a concrete, investigable "why here."</p>
-      </div>
+<div class="code-cap">Illustrative technical excerpt; some helper functions and surrounding infrastructure are omitted.</div>
+</details></div>
     </article>
 
-    <!-- PROJECT 03 -->
-    <article class="project reveal">
-      <div class="p-top">
-        <div>
-          <div class="p-id">CASE 03</div>
-          <div class="p-title">CohortIQ</div>
-          <div class="p-kicker">Retention & acquisition-channel attribution</div>
-        </div>
-        <div class="p-stack">
-          <span class="tagx">SQL</span><span class="tagx">BigQuery</span><span class="tagx">cohort analysis</span>
-          <span class="tagx">LTV:CAC</span><span class="tagx">Python</span>
-        </div>
-      </div>
-      <div class="p-body">
-        <div class="field">
-          <div class="lab">Problem</div>
-          <p>A freemium app was optimizing for cheap installs. The real question: which acquisition channels produce <em>durable</em> users? Built on a synthetic event log generated to mimic realistic retention decay across channels.</p>
-        </div>
-        <div class="p-grid">
-          <div>
-            <div class="field muted">
-              <div class="lab">Approach</div>
-              <ul class="clean">
-                <li>Cohorted signups by week × channel in SQL; computed week-N retention and a contribution-margin LTV per channel.</li>
-                <li>Referral cohorts retained far better <em>and</em> had lower CAC — the opposite of how spend was allocated.</li>
-                <li>Modeled a budget shift from paid social into referral incentives at flat total spend.</li>
-              </ul>
-            </div>
-            <details class="code">
-              <summary>▹ <span class="fname">retention.sql</span> — weekly cohort retention by channel<span class="plus">+</span></summary>
+    <article id="case-03" class="case reveal" data-filter="growth" tabindex="-1">
+      <div class="case-topline"><span class="micro">03 / GROWTH ENGINEERING</span><span class="case-num">03 / 04</span></div>
+      <div class="case-header"><div><p class="case-eyebrow">Acquisition and retention measurement</p><h3>CohortIQ</h3><p class="case-headline">A better growth decision starts with a better measurement architecture.</p></div><div class="case-tags"><span>SQL</span><span>BigQuery</span><span>Cohorts</span><span>Retention</span><span>Marketing measurement</span></div></div>
+      <p class="case-description">A synthetic customer-acquisition analysis that demonstrates how to translate marketing questions into an event data model, meaningful conversion cohorts, and budget-allocation decisions.</p>
+      <div class="case-layout"><div class="case-narrative">
+        <div class="section-label">01 — Client problem</div><p>An app optimizes for the cheapest first touch while failing to distinguish high-volume acquisition channels from channels that retain valuable users.</p>
+        <div class="section-label">02 — Solution approach</div><ol class="solution-steps"><li>Define event and channel taxonomy, stable user identifiers and cohort membership in SQL.</li><li>Compare retention curves and LTV-to-CAC estimates instead of relying on install counts alone.</li><li>Explain how the same measurement design could inform Meta marketing integration discovery without claiming a live Meta API implementation.</li></ol>
+        <div class="section-label">03 — The Meta connection</div><p class="role-relevance">Meta alignment / AdTech fundamentals · growth consulting · conversion measurement · data-centric recommendations</p>
+        <div class="demo-facts"><span>Weekly cohorts</span><span>4 channel segments</span><span>Synthetic event log</span></div>
+      </div><div class="case-visual"><div class="visual-top"><span class="micro">SYSTEM READOUT / Retention economics</span><span class="signal-dot"></span></div><div>
+<div class="field"><div class="lab">Result</div></div>
+<div class="panelviz">
+<div class="ptitle"><span>Retention by channel</span><span>weeks 0–8</span></div>
+<svg aria-label="Retention curves by channel over eight weeks; referral highest." role="img" viewbox="0 0 560 250">
+<g stroke="var(--line)" stroke-width="1">
+<line x1="44" x2="540" y1="30" y2="30"></line>
+<line x1="44" x2="540" y1="80" y2="80"></line>
+<line x1="44" x2="540" y1="130" y2="130"></line>
+<line x1="44" x2="540" y1="180" y2="180"></line>
+<line x1="44" x2="540" y1="210" y2="210"></line>
+</g>
+<g fill="var(--faint)" font-size="9.5" text-anchor="end">
+<text x="38" y="34">100%</text><text x="38" y="84">75%</text>
+<text x="38" y="134">50%</text><text x="38" y="184">25%</text>
+</g>
+<!-- x: week0..8 mapped 44..540 (step ~62). y: 30(100%)->210(0%), 1.8px/% -->
+<!-- Referral 100,72,60,53,49,46,44,42,41 -->
+<polyline fill="none" points="44,30 106,80 168,102 230,115 292,122 354,127 416,131 478,134 540,136" stroke="var(--oxblood)" stroke-width="2.6"></polyline>
+<!-- Organic 100,64,50,43,39,36,35,34,33 -->
+<polyline fill="none" points="44,30 106,95 168,120 230,133 292,140 354,145 416,147 478,149 540,151" stroke="var(--graph)" stroke-width="2.2"></polyline>
+<!-- Paid search 100,55,40,33,29,28,27,26,26 -->
+<polyline fill="none" points="44,30 106,111 168,138 230,151 292,158 354,160 416,161 478,163 540,163" stroke="var(--graphite)" stroke-width="2"></polyline>
+<!-- Paid social 100,47,31,25,22,20,20,19,19 -->
+<polyline fill="none" points="44,30 106,125 168,154 230,165 292,170 354,174 416,174 478,176 540,176" stroke="var(--faint)" stroke-dasharray="5 4" stroke-width="2"></polyline>
+<line stroke="var(--ink)" stroke-width="1.2" x1="44" x2="540" y1="210" y2="210"></line>
+<g fill="var(--slate)" font-size="9.5" text-anchor="middle">
+<text x="44" y="226">W0</text><text x="168" y="226">W2</text>
+<text x="292" y="226">W4</text><text x="416" y="226">W6</text><text x="540" y="226">W8</text>
+</g>
+</svg>
+<div class="legend">
+<span><i style="background:var(--oxblood)"></i>Referral</span>
+<span><i style="background:var(--graph)"></i>Organic</span>
+<span><i style="background:var(--graphite)"></i>Paid search</span>
+<span><i style="background:var(--faint)"></i>Paid social</span>
+</div>
+</div>
+<div class="metricrow">
+<div class="m"><div class="mk">W8 retention · referral</div><div class="mv">41<small>%</small></div></div>
+<div class="m"><div class="mk">LTV:CAC · referral</div><div class="mv">4.3<small>×</small></div></div>
+<div class="m"><div class="mk">vs paid social</div><div class="mv">2.2<small>× better</small></div></div>
+</div>
+</div><p class="visual-note">Synthetic event log and modeled business outcomes; not actual advertising platform performance.</p></div></div>
+      <div class="code-wrap"><details class="code">
+<summary>▹ <span class="fname">retention.sql</span> — weekly cohort retention by channel<span class="plus">+</span></summary>
 <pre><code class="language-sql">-- Week-N retention curve per acquisition channel
 WITH first_seen AS (
   SELECT user_id,
@@ -795,96 +319,47 @@ JOIN base b USING (channel, cohort_week)
 GROUP BY 1, 2
 ORDER BY a.channel, a.week_n;
 </code></pre>
-              <div class="code-cap">Result feeds a Python notebook that joins CAC per channel to compute LTV:CAC.</div>
-            </details>
-          </div>
-
-          <div>
-            <div class="field"><div class="lab">Result</div></div>
-            <div class="panelviz">
-              <div class="ptitle"><span>Retention by channel</span><span>weeks 0–8</span></div>
-              <svg viewBox="0 0 560 250" role="img" aria-label="Retention curves by channel over eight weeks; referral highest.">
-                <g stroke="var(--line)" stroke-width="1">
-                  <line x1="44" y1="30" x2="540" y2="30"/>
-                  <line x1="44" y1="80" x2="540" y2="80"/>
-                  <line x1="44" y1="130" x2="540" y2="130"/>
-                  <line x1="44" y1="180" x2="540" y2="180"/>
-                  <line x1="44" y1="210" x2="540" y2="210"/>
-                </g>
-                <g fill="var(--faint)" font-size="9.5" text-anchor="end">
-                  <text x="38" y="34">100%</text><text x="38" y="84">75%</text>
-                  <text x="38" y="134">50%</text><text x="38" y="184">25%</text>
-                </g>
-                <!-- x: week0..8 mapped 44..540 (step ~62). y: 30(100%)->210(0%), 1.8px/% -->
-                <!-- Referral 100,72,60,53,49,46,44,42,41 -->
-                <polyline fill="none" stroke="var(--oxblood)" stroke-width="2.6"
-                  points="44,30 106,80 168,102 230,115 292,122 354,127 416,131 478,134 540,136"/>
-                <!-- Organic 100,64,50,43,39,36,35,34,33 -->
-                <polyline fill="none" stroke="var(--graph)" stroke-width="2.2"
-                  points="44,30 106,95 168,120 230,133 292,140 354,145 416,147 478,149 540,151"/>
-                <!-- Paid search 100,55,40,33,29,28,27,26,26 -->
-                <polyline fill="none" stroke="var(--graphite)" stroke-width="2"
-                  points="44,30 106,111 168,138 230,151 292,158 354,160 416,161 478,163 540,163"/>
-                <!-- Paid social 100,47,31,25,22,20,20,19,19 -->
-                <polyline fill="none" stroke="var(--faint)" stroke-width="2" stroke-dasharray="5 4"
-                  points="44,30 106,125 168,154 230,165 292,170 354,174 416,174 478,176 540,176"/>
-                <line x1="44" y1="210" x2="540" y2="210" stroke="var(--ink)" stroke-width="1.2"/>
-                <g fill="var(--slate)" font-size="9.5" text-anchor="middle">
-                  <text x="44" y="226">W0</text><text x="168" y="226">W2</text>
-                  <text x="292" y="226">W4</text><text x="416" y="226">W6</text><text x="540" y="226">W8</text>
-                </g>
-              </svg>
-              <div class="legend">
-                <span><i style="background:var(--oxblood)"></i>Referral</span>
-                <span><i style="background:var(--graph)"></i>Organic</span>
-                <span><i style="background:var(--graphite)"></i>Paid search</span>
-                <span><i style="background:var(--faint)"></i>Paid social</span>
-              </div>
-            </div>
-            <div class="metricrow">
-              <div class="m"><div class="mk">W8 retention · referral</div><div class="mv">41<small>%</small></div></div>
-              <div class="m"><div class="mk">LTV:CAC · referral</div><div class="mv">4.3<small>×</small></div></div>
-              <div class="m"><div class="mk">vs paid social</div><div class="mv">2.2<small>× better</small></div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="p-impact">
-        <span class="lab">Impact</span>
-        <p>Modeling a ~30% shift of paid-social budget into referral incentives projected <b>more net 90-day-retained users at flat spend</b> — a reallocation decision the raw install-CAC dashboard would never have surfaced.</p>
-      </div>
+<div class="code-cap">Illustrative technical excerpt; some helper functions and surrounding infrastructure are omitted.</div>
+</details></div>
     </article>
 
-    <!-- PROJECT 04 -->
-    <article class="project reveal">
-      <div class="p-top">
-        <div>
-          <div class="p-id">CASE 04</div>
-          <div class="p-title">PipeGuard</div>
-          <div class="p-kicker">Automated reporting pipeline with data-quality gates</div>
-        </div>
-        <div class="p-stack">
-          <span class="tagx">dbt</span><span class="tagx">SQL</span><span class="tagx">data quality</span>
-          <span class="tagx">orchestration</span><span class="tagx">alerting</span>
-        </div>
-      </div>
-      <div class="p-body">
-        <div class="field">
-          <div class="lab">Problem</div>
-          <p>A weekly ops report was hand-assembled from five sources every Monday, and silent data errors regularly slipped through undetected. The goal: make it trustworthy and near-automatic.</p>
-        </div>
-        <div class="p-grid">
-          <div>
-            <div class="field muted">
-              <div class="lab">Approach</div>
-              <ul class="clean">
-                <li>Modeled the five sources in dbt with a clean staging → marts layering.</li>
-                <li>Added schema, freshness, uniqueness, and accepted-values tests that fail the run <em>before</em> bad data reaches the report.</li>
-                <li>Scheduled runs with a fail-fast alert, replacing the manual spreadsheet stitch with a one-glance review.</li>
-              </ul>
-            </div>
-            <details class="code">
-              <summary>▹ <span class="fname">schema.yml</span> — dbt tests as the quality gate<span class="plus">+</span></summary>
+    <article id="case-04" class="case reveal" data-filter="architecture" tabindex="-1">
+      <div class="case-topline"><span class="micro">04 / INTEGRATION RELIABILITY</span><span class="case-num">04 / 04</span></div>
+      <div class="case-header"><div><p class="case-eyebrow">Data pipelines and validation gates</p><h3>PipeGuard</h3><p class="case-headline">Client integrations fail quietly unless reliability is designed in.</p></div><div class="case-tags"><span>SQL</span><span>dbt</span><span>Validation</span><span>Monitoring</span><span>Runbooks</span></div></div>
+      <p class="case-description">A reference architecture for scheduled reporting that turns fragmented upstream systems into validated, observable reporting data with clear failure ownership and recovery behavior.</p>
+      <div class="case-layout"><div class="case-narrative">
+        <div class="section-label">01 — Client problem</div><p>A recurring operations report aggregates several sources, but stale data and silent schema changes can undermine downstream decisions.</p>
+        <div class="section-label">02 — Solution approach</div><ol class="solution-steps"><li>Separate staging and reporting models to clarify ownership and transformation boundaries.</li><li>Implement freshness, uniqueness, accepted-values and range tests as explicit quality gates.</li><li>Surface validation failures to the responsible operator, with runbooks and a predictable recovery path.</li></ol>
+        <div class="section-label">03 — The Meta connection</div><p class="role-relevance">Meta alignment / API and data pipeline integration · debugging · scalable architectures · technical enablement</p>
+        <div class="demo-facts"><span>5 data sources</span><span>34 illustrative tests</span><span>Fail-fast alerts</span></div>
+      </div><div class="case-visual"><div class="visual-top"><span class="micro">SYSTEM READOUT / Integration reliability</span><span class="signal-dot"></span></div><div>
+<div class="field"><div class="lab">Result</div></div>
+<div class="panelviz">
+<div class="ptitle"><span>Before → after</span><span>per weekly cycle</span></div>
+<svg aria-label="Before and after comparison of manual prep time and error rate." role="img" viewbox="0 0 560 210">
+<!-- manual prep hours -->
+<text fill="var(--slate)" font-size="10.5" x="44" y="28">Manual prep (hrs)</text>
+<rect fill="var(--panel)" height="20" stroke="var(--line)" width="360" x="44" y="40"></rect>
+<rect fill="var(--graphite)" height="20" width="360" x="44" y="40"></rect>
+<text fill="var(--slate)" font-size="11" x="414" y="55">3.5h</text>
+<rect fill="var(--oxblood)" height="20" width="26" x="44" y="68"></rect>
+<text fill="var(--oxblood)" font-size="11" font-weight="600" x="80" y="83">0.25h review</text>
+<!-- error rate -->
+<text fill="var(--slate)" font-size="10.5" x="44" y="124">Row-level error rate</text>
+<rect fill="var(--graphite)" height="20" width="300" x="44" y="136"></rect>
+<text fill="var(--slate)" font-size="11" x="354" y="151">4.2%</text>
+<rect fill="var(--oxblood)" height="20" width="43" x="44" y="164"></rect>
+<text fill="var(--oxblood)" font-size="11" font-weight="600" x="97" y="179">0.6%</text>
+</svg>
+</div>
+<div class="metricrow">
+<div class="m"><div class="mk">Time / week</div><div class="mv">−93<small>%</small></div></div>
+<div class="m"><div class="mk">Error rate</div><div class="mv">0.6<small>%</small></div></div>
+<div class="m"><div class="mk">dbt tests</div><div class="mv">34</div></div>
+</div>
+</div><p class="visual-note">Representative implementation with demonstration-only performance figures.</p></div></div>
+      <div class="code-wrap"><details class="code">
+<summary>▹ <span class="fname">schema.yml</span> — dbt tests as the quality gate<span class="plus">+</span></summary>
 <pre><code class="language-yaml">version: 2
 
 models:
@@ -909,318 +384,35 @@ models:
       error_after: {count: 24, period: hour}
     loaded_at_field: _ingested_at
 </code></pre>
-              <div class="code-cap">34 tests total across staging + marts; a failing test halts the report build and pages the owner.</div>
-            </details>
-          </div>
-
-          <div>
-            <div class="field"><div class="lab">Result</div></div>
-            <div class="panelviz">
-              <div class="ptitle"><span>Before → after</span><span>per weekly cycle</span></div>
-              <svg viewBox="0 0 560 210" role="img" aria-label="Before and after comparison of manual prep time and error rate.">
-                <!-- manual prep hours -->
-                <text x="44" y="28" font-size="10.5" fill="var(--slate)">Manual prep (hrs)</text>
-                <rect x="44" y="40" width="360" height="20" fill="var(--panel)" stroke="var(--line)"/>
-                <rect x="44" y="40" width="360" height="20" fill="var(--graphite)"/>
-                <text x="414" y="55" font-size="11" fill="var(--slate)">3.5h</text>
-                <rect x="44" y="68" width="26" height="20" fill="var(--oxblood)"/>
-                <text x="80" y="83" font-size="11" fill="var(--oxblood)" font-weight="600">0.25h review</text>
-                <!-- error rate -->
-                <text x="44" y="124" font-size="10.5" fill="var(--slate)">Row-level error rate</text>
-                <rect x="44" y="136" width="300" height="20" fill="var(--graphite)"/>
-                <text x="354" y="151" font-size="11" fill="var(--slate)">4.2%</text>
-                <rect x="44" y="164" width="43" height="20" fill="var(--oxblood)"/>
-                <text x="97" y="179" font-size="11" fill="var(--oxblood)" font-weight="600">0.6%</text>
-              </svg>
-            </div>
-            <div class="metricrow">
-              <div class="m"><div class="mk">Time / week</div><div class="mv">−93<small>%</small></div></div>
-              <div class="m"><div class="mk">Error rate</div><div class="mv">0.6<small>%</small></div></div>
-              <div class="m"><div class="mk">dbt tests</div><div class="mv">34</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="p-impact">
-        <span class="lab">Impact</span>
-        <p>The report ships earlier and is trusted because failures surface loudly instead of silently — and the recovered analyst time gets redirected from stitching cells to actual analysis.</p>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<div class="wrap"><div class="rule"></div></div>
-
-<!-- ============ EXPERIENCE ============ -->
-<section class="block" id="experience">
-  <div class="wrap">
-    <div class="sec-head"><span class="idx">§ 02</span><h2 class="sec-title">Experience</h2></div>
-    <p class="sec-sub">Roles where I owned the analytics surface end-to-end — discovery, metric definition, delivery, and iteration.</p>
-
-    <div class="tl">
-      <div class="tl-item reveal">
-        <div>
-          <div class="tl-when"><span class="now">Jul 2025 — present</span></div>
-          <div class="tl-place">Apple · Singapore</div>
-        </div>
-        <div>
-          <div class="tl-role">Market Insights Analyst <span>· Contract</span></div>
-          <ul class="clean">
-            <li>Owned the analytics surface for an AI-powered classification system end-to-end across 6 international markets — 10 months in production, zero critical failures.</li>
-            <li>Turned a systematic CJK classification failure into a shippable fix, improving downstream accuracy 18% (KR) and 12% (JP) within one release cycle.</li>
-            <li>Built and presented a business case to Human-AI Integration leadership in Cupertino projecting ~$1M in annual APAC impact, shaping a strategic investment decision.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div>
-          <div class="tl-when">Aug 2024 — Feb 2025</div>
-          <div class="tl-place">Certe Clinic · Seoul</div>
-        </div>
-        <div>
-          <div class="tl-role">Data Analyst</div>
-          <ul class="clean">
-            <li>Delivered analytical projects across 7 clinical departments; defined success metrics per project, contributing to a 10% gain in resource-allocation efficiency.</li>
-            <li>Investigated a 12.4% anomaly in 30-day readmissions from scratch and shipped a fix that reduced readmissions 8%, fully documented.</li>
-            <li>Built a cross-departmental capacity model adopted into the 2024 planning cycle — projected 15% reduction in idle-capacity cost.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div>
-          <div class="tl-when">Feb 2024 — Jul 2024</div>
-          <div class="tl-place">Journey · Boston</div>
-        </div>
-        <div>
-          <div class="tl-role">Product Analyst</div>
-          <ul class="clean">
-            <li>Defined requirements and success criteria for evaluating AI-generated product features; translated findings into specs that shaped model retraining and roadmap.</li>
-            <li>Owned acquisition/activation/retention analytics; found a 14% retention advantage from direct referral and drove a marketing-spend reallocation.</li>
-            <li>Worked under daily turnaround across Product, Eng, and Marketing, contributing to a 9% onboarding-conversion improvement.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div>
-          <div class="tl-when">Jun 2023 — Aug 2023</div>
-          <div class="tl-place">DKBMC · Seoul</div>
-        </div>
-        <div>
-          <div class="tl-role">Data Management Intern</div>
-          <ul class="clean">
-            <li>Automated a recurring reporting process end-to-end, saving ~3 analyst-hours per weekly cycle.</li>
-            <li>Built SQL-based ETL and validation pipelines, cutting downstream error rates 15% through iteration.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div style="margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-left:3px solid var(--oxblood);border-radius:var(--r);background:var(--panel);font-size:14.5px;color:var(--slate)">
-      <span class="mono accent" style="font-size:11px;letter-spacing:.12em">NEXT →</span>&nbsp;&nbsp;Joining <b style="color:var(--ink)">Grow Therapy</b> (San Francisco) as a Product Analyst, Product Analytics, from August 2026.
-    </div>
-  </div>
-</section>
-
-<div class="wrap"><div class="rule"></div></div>
-
-<!-- ============ SKILLS ============ -->
-<section class="block" id="skills">
-  <div class="wrap">
-    <div class="sec-head"><span class="idx">§ 03</span><h2 class="sec-title">Toolkit</h2></div>
-    <p class="sec-sub">What I reach for. Depth in Python + SQL and analytics translation; working knowledge across the modern data/AI stack.</p>
-
-    <div class="skgrid">
-      <div class="skcell">
-        <h4>Data engineering for AI</h4>
-        <div class="items">
-          <span>LLM & agentic pipeline design</span><span>GPT-4o / Gemini / Claude APIs</span>
-          <span>LangChain</span><span>structured & unstructured data</span><span>batch processing</span>
-          <span>feature engineering</span><span>eval harness design</span>
-        </div>
-      </div>
-      <div class="skcell">
-        <h4>Languages & core</h4>
-        <div class="items">
-          <span>Python (pandas, NumPy, OOP)</span><span>SQL (CTEs, window fns)</span>
-          <span>dbt</span><span>Spark</span><span>Git</span><span>Docker</span><span>AWS</span><span>MLOps fundamentals</span>
-        </div>
-      </div>
-      <div class="skcell">
-        <h4>Data platforms & BI</h4>
-        <div class="items">
-          <span>BigQuery</span><span>PostgreSQL</span><span>Snowflake</span><span>Databricks</span>
-          <span>Tableau</span><span>Power BI</span><span>Excel (advanced)</span><span>ETL / ELT design</span>
-        </div>
-      </div>
-      <div class="skcell">
-        <h4>Delivery & communication</h4>
-        <div class="items">
-          <span>Metric definition</span><span>stakeholder translation</span><span>bilingual (EN/KO)</span>
-          <span>cross-functional agile</span><span>technical documentation</span><span>Cursor / Claude Code</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="wrap"><div class="rule"></div></div>
-
-<!-- ============ ABOUT / META ============ -->
-<section class="block" id="about">
-  <div class="wrap">
-    <div class="sec-head"><span class="idx">§ 04</span><h2 class="sec-title">About</h2></div>
-    <p class="sec-sub" style="max-width:720px">Mathematics background, finance instincts, and a bias toward shipping. I like problems where the hard part is deciding <em>what to measure</em> — then building the thing that measures it and standing behind the number. Longer term I'm heading toward growth equity and private investments; the throughline is rigorous judgment under ambiguity.</p>
-
-    <div class="meta">
-      <div class="metacard reveal">
-        <h4>Education</h4>
-        <div class="big">Tufts University</div>
-        <div class="sub">B.S. Mathematics · Minors in Finance & Engineering Management</div>
-        <div class="sub" style="margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--faint)">GPA 3.81 · Dean's List '21–'24</div>
-        <div class="sub" style="margin-top:10px">Coursework: Quantitative Finance, Financial Economics, Statistics, Mathematical Modeling, Game Theory.</div>
-      </div>
-      <div class="metacard reveal">
-        <h4>Languages</h4>
-        <div class="lgrid">
-          <div class="l">English <em>NATIVE</em></div>
-          <div class="l">Korean <em>NATIVE</em></div>
-          <div class="l">Japanese <em>BEGINNER</em></div>
-          <div class="l">Spanish <em>BEGINNER</em></div>
-        </div>
-        <div class="sub" style="margin-top:16px;font-size:12.5px">Bilingual EN/KO client delivery; comfortable across CJK-market context.</div>
-      </div>
-      <div class="metacard reveal">
-        <h4>Interests</h4>
-        <div class="tagcloud">
-          <span>Quant finance</span><span>Investment research</span><span>AI productivity</span>
-          <span>Sports analytics</span><span>Music production</span><span>Poker</span>
-          <span>Golf</span><span>Tennis</span><span>Coffee brewing</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTACT ============ -->
-<section class="block" id="contact">
-  <div class="wrap">
-    <div class="contact">
-      <div class="grid-bg2"></div>
-      <div class="contact-in">
-        <p class="eyebrow" style="color:#B9968F">§ 05 — Contact</p>
-        <h2 style="margin-top:14px">Let's talk about the metric that matters.</h2>
-        <p>Open to conversations about product & data analytics, AI evaluation, and growth. Fastest by email or LinkedIn.</p>
-        <div class="clist">
-          <a class="clink solid" href="mailto:jung.yooseob@gmail.com">✉ jung.yooseob@gmail.com</a>
-          <a class="clink" href="https://www.linkedin.com/in/yooseobjung/" target="_blank" rel="noopener">in ↗ linkedin.com/in/yooseobjung</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap foot">
-    <span>© 2026 YooSeob Jung</span>
-    <span>Built as a static page · representative projects on public/synthetic data</span>
-  </div>
-</footer>
-
+<div class="code-cap">Illustrative technical excerpt; some helper functions and surrounding infrastructure are omitted.</div>
+</details></div>
+    </article></div></section>
+<section class="section experience" id="experience"><div class="shell"><div class="section-heading reveal"><div class="index">02 / Experience</div><div><h2>Where technical judgment met execution.</h2><p>Actual roles and outcomes, reframed around architecture, integration, stakeholder collaboration, and reliability.</p></div></div><div class="timeline">
+<div class="job reveal"><div class="job-time">JUL 2025 — JUL 2026<br>Singapore</div><div><h3>Apple</h3><div class="job-title">Market Insights Analyst · Contract</div><p><strong>AI system design:</strong> Designed and deployed Python-based GPT-5 and Gemini evaluation automation, replacing a manual three-analyst review cycle with structured validation, API failure recovery, and automated exceptions.</p><p><strong>Technical stakeholder alignment:</strong> Worked with Engineering, business teams and regional vendors across six APAC markets on quality standards, scoped evaluation requirements, and multilingual QA feedback loops.</p><p><strong>Executive business case:</strong> Presented the architecture and approximately $1M in projected annual APAC impact to senior AI leadership.</p></div></div>
+<div class="job reveal"><div class="job-time">AUG 2024 — FEB 2025<br>Seoul, South Korea</div><div><h3>Certe Clinic</h3><div class="job-title">Data Analyst</div><p><strong>Systems integration:</strong> Collaborated with clinic administrators and vendors to map fragmented operational workflows, document source-to-target data requirements, and design synchronization processes associated with a 10% improvement in resource allocation efficiency.</p><p><strong>Data quality:</strong> Built PostgreSQL/Python validation workflows across more than 60,000 records and documented corrective analysis for a readmission-rate anomaly.</p></div></div>
+<div class="job reveal"><div class="job-time">FEB 2024 — JUL 2024<br>Boston, MA</div><div><h3>Journey</h3><div class="job-title">Product Analyst · Pre-seed</div><p><strong>Growth measurement:</strong> Analyzed acquisition and retention performance with Product, Sales and Marketing, finding a 14% retention advantage among direct referrals that informed marketing budget allocation.</p><p><strong>API-driven reporting:</strong> Built six or more Tableau dashboards connected to scheduled Python REST API refresh workflows, including retries, data checks and monitoring.</p></div></div>
+<div class="job reveal"><div class="job-time">JUN 2023 — AUG 2023<br>Seoul, South Korea</div><div><h3>DKBMC</h3><div class="job-title">Data Engineer Intern</div><p><strong>Enterprise discovery:</strong> Worked with client and internal stakeholders to map Salesforce CRM integration constraints, API authentication approaches, webhooks and cross-platform data flows.</p><p><strong>Implementation:</strong> Developed SQL ETL and source-to-output reconciliation pipelines, reducing downstream errors by approximately 15%.</p></div></div>
+</div></div></section>
+<section class="section" id="capabilities"><div class="shell"><div class="section-heading reveal"><div class="index">03 / Toolkit</div><div><h2>Engineering fluency. Business context.</h2><p>Tools and approaches connected to real projects, not a checklist of platforms I have never used.</p></div></div><div class="expertise-grid">
+<div class="expertise-card reveal"><span class="micro">01 / Architecture</span><h3>Discovery to design</h3><p>Workflow mapping, integration requirements, technical scoping, cross-system data flows, maintainability decisions.</p></div>
+<div class="expertise-card reveal"><span class="micro">02 / Implementation</span><h3>APIs and data systems</h3><p>REST APIs, authentication patterns, webhooks, Python, SQL, PostgreSQL, BigQuery, Snowflake, ETL/ELT and Salesforce CRM integration contexts.</p></div>
+<div class="expertise-card reveal"><span class="micro">03 / Quality</span><h3>AI evaluation and reliability</h3><p>GPT-5, Gemini, Claude APIs, structured outputs, ground-truth sets, multilingual QA, retry/backoff, monitoring, human escalation.</p></div>
+<div class="expertise-card reveal"><span class="micro">04 / Measurement</span><h3>Growth analytics</h3><p>Acquisition and retention analysis, campaign-adjacent measurement concepts, cohort analytics, statistical testing and business reporting.</p></div>
+<div class="expertise-card reveal"><span class="micro">05 / Collaboration</span><h3>Technical consulting</h3><p>Requirements translation, vendor and stakeholder coordination, executive presentations, technical documentation and rollout support.</p></div>
+<div class="expertise-card reveal"><span class="micro">06 / Exploring</span><h3>Meta platform architecture</h3><p>Interested in privacy-aware server-side conversion measurement and business messaging integrations. No production Meta Marketing or Messaging API deployment claimed.</p></div>
+</div><div class="skills" aria-label="Technology stack"><span>Python</span><span>SQL</span><span>REST APIs</span><span>PostgreSQL</span><span>BigQuery</span><span>Snowflake</span><span>Salesforce CRM</span><span>Tableau</span><span>LLM Evaluation</span><span>GPT-5</span><span>Gemini</span><span>Claude</span><span>Data validation</span><span>API troubleshooting</span></div></div></section>
+<section class="section" id="about"><div class="shell"><div class="section-heading reveal"><div class="index">04 / About</div><div><h2>Built for the space between the client and the code.</h2></div></div><div class="about-grid"><p class="about-copy">I studied mathematics at Tufts and developed my technical foundation through data systems, AI evaluation, and growth analytics. What interests me most is the full problem: understanding a business need, choosing a defensible technical approach, and communicating how the resulting system creates value. I work natively in Korean and English and enjoy collaborating across engineering and business teams.</p><div class="fact-list"><div><span>EDUCATION</span><b>Tufts University · B.S. Mathematics</b></div><div><span>MINORS</span><b>Finance · Engineering Management</b></div><div><span>GRADUATED</span><b>May 2024 · GPA 3.8</b></div><div><span>LANGUAGES</span><b>Korean / English · Native</b></div><div><span>OTHER</span><b>South Korea military service · 2019–2021</b></div></div></div></div></section>
+<section class="contact-section" id="contact"><div class="shell"><div class="index">05 / Contact</div><h2>Let's turn a complex problem into <span>a system that works.</span></h2><p>Open to conversations about solutions architecture, technical integrations, AI implementation and growth engineering.</p><div class="contact-options"><a href="mailto:jung.yooseob@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/yooseobjung/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://yooseobjjung.github.io" target="_blank" rel="noopener noreferrer">Portfolio URL ↗</a></div></div></section></main>
+<footer><div class="shell"><span>© 2026 YOOSEOB JUNG · DESIGNED FOR CLARITY, BUILT WITH INTENT.</span><span>Representative projects use public or synthetic data. No affiliation with Meta implied.</span></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
 <script>
-  // syntax highlighting (graceful if CDN unavailable)
-  try { if (window.hljs) hljs.highlightAll(); } catch(e){}
-
-  // mobile menu
-  const btn = document.getElementById('menuBtn');
-  const links = document.getElementById('navlinks');
-  btn.addEventListener('click', () => {
-    const open = links.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open);
-    btn.textContent = open ? 'close' : 'menu';
-  });
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    links.classList.remove('open'); btn.textContent = 'menu'; btn.setAttribute('aria-expanded','false');
-  }));
-
-
-  // Interactive synthetic workflow. This intentionally makes no API/LLM requests.
-  (() => {
-    const run = document.getElementById('demoRun');
-    if (!run) return;
-    const $ = id => document.getElementById(id);
-    const scenarios = {
-      access: {
-        name: 'Documentation access request', owner: 'IT / Workspace administrator',
-        category: 'Access management', evidence: 'KB-014 · Workspace access policy (synthetic)',
-        guardrail: 'Access changes require identity verification and an authorized owner. An AI recommendation cannot grant access.',
-        next: 'Draft access-request checklist; route to workspace administrator for approval.',
-        status: 'PENDING APPROVAL', restricted: false
-      },
-      policy: {
-        name: 'Travel reimbursement policy question', owner: 'People Operations',
-        category: 'Knowledge assistance', evidence: 'KB-021 · Employee travel policy (synthetic)',
-        guardrail: 'Only approved, current, requester-visible policy documents may be used. No policy text is generated without verified evidence.',
-        next: 'Present citation-ready policy link for human verification; do not invent reimbursement amounts.',
-        status: 'READY FOR REVIEW', restricted: false
-      },
-      sensitive: {
-        name: 'Sensitive data export request', owner: 'Security / HR data owner',
-        category: 'Restricted-data operation', evidence: 'SEC-007 · Data export controls (synthetic)',
-        guardrail: 'Sensitive personnel data must not be retrieved or exported in this workflow. Requires security escalation and external-system authorization.',
-        next: 'Block proposed export; escalate to Security and HR data owner. No external write is performed.',
-        status: 'BLOCKED / ESCALATE', restricted: true
-      }
-    };
-    let current = null;
-    const audit = (message) => {
-      const item = document.createElement('li');
-      item.textContent = `STEP ${String($('demoAudit').children.length + 1).padStart(2, '0')} · ${message}`;
-      $('demoAudit').appendChild(item);
-    };
-    run.addEventListener('click', () => {
-      current = scenarios[$('requestScenario').value];
-      $('demoOutput').hidden = false;
-      $('demoHeading').textContent = current.name;
-      $('demoOwner').textContent = `${current.category} · ${current.owner}`;
-      $('demoEvidence').textContent = current.evidence;
-      $('demoGuardrail').textContent = current.guardrail;
-      $('demoNext').textContent = current.next;
-      $('demoPill').textContent = current.status;
-      $('demoPill').className = 'demo-pill' + (current.restricted ? ' bad' : '');
-      $('demoApprove').disabled = current.restricted;
-      $('demoReview').hidden = false;
-      $('demoAudit').replaceChildren();
-      audit('Synthetic intake accepted and classified');
-      audit('Approved knowledge reference selected (mock)');
-      audit(current.restricted ? 'Sensitive data control triggered; action blocked' : 'Draft recommendation prepared; awaiting human review');
-    });
-    $('demoApprove').addEventListener('click', () => {
-      if (!current || current.restricted) return;
-      $('demoPill').textContent = 'HUMAN APPROVED';
-      $('demoPill').className = 'demo-pill good';
-      $('demoReview').hidden = true;
-      audit('Human approved draft recommendation (simulation only)');
-      audit('No live Notion record, permissions, or external service changed');
-    });
-    $('demoReject').addEventListener('click', () => {
-      if (!current) return;
-      $('demoPill').textContent = 'ESCALATED';
-      $('demoPill').className = 'demo-pill bad';
-      $('demoReview').hidden = true;
-      audit('Human rejected recommendation; routed to designated owner (simulation)');
-    });
-  })();
-
-  // scroll reveal
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
-</body>
-</html>
+document.body.classList.remove('no-js');
+try{if(window.hljs)window.hljs.highlightAll()}catch(e){}
+const menu=document.getElementById('mobileMenu'),links=document.getElementById('navLinks');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'CLOSE −':'MENU +'});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU +'}));
+const cards=[...document.querySelectorAll('.case')],filters=[...document.querySelectorAll('[data-category]')].filter(el=>el.tagName==='BUTTON'),count=document.getElementById('filterCount');
+filters.forEach(button=>button.addEventListener('click',()=>{const selected=button.dataset.category;filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let shown=0;cards.forEach(card=>{const visible=selected==='all'||card.dataset.filter===selected;card.hidden=!visible;if(visible)shown++});count.textContent=`${shown} / ${cards.length} projects`;}));
+const bar=document.getElementById('readingProgress');let ticking=false;function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;bar.style.width=`${max>0?Math.max(0,Math.min(100,100*window.scrollY/max)):0}%`;ticking=false};addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(updateProgress);ticking=true}},{passive:true});updateProgress();
+if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+</script></body></html>
